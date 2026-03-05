@@ -15,6 +15,21 @@
     - [Maîtriser l’automatisation – pourquoi l’architecture est le levier de la transformation numérique](#maîtriser-lautomatisation--pourquoi-larchitecture-est-le-levier-de-la-transformation-numérique)
     - [Les logiciels open source en tant que pilier de la souveraineté numérique](#les-logiciels-open-source-en-tant-que-pilier-de-la-souveraineté-numérique)
     - [Souveraineté numérique – analyse factuelle des alternatives à Microsoft 365](#souveraineté-numérique--analyse-factuelle-des-alternatives-à-microsoft-365)
+  - [Débat après-midi 14:00 - 15:00](#débat-après-midi-1400---1500)
+    - [Débat 3 après-midi Souveraineté informatique (niveau : canton, commune ou ville)](#débat-3-après-midi-souveraineté-informatique-niveau--canton-commune-ou-ville)
+  - [Atelier après-midi 14:00 - 15:30](#atelier-après-midi-1400---1530)
+    - [Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique](#atelier-3-après-midi-architecture-de-référence-des-espaces-de-données--transfert-vers-la-pratique)
+  - [Exposés Applications métier 14:00 - 15:30 Uhr](#exposés-applications-métier-1400---1530-uhr)
+    - [Applications métier alignées sur des architectures de référence](#applications-métier-alignées-sur-des-architectures-de-référence)
+    - [Du formulaire à la gestion des démarches : architecture du guichet unique numérique du canton de Thurgovie](#du-formulaire-à-la-gestion-des-démarches--architecture-du-guichet-unique-numérique-du-canton-de-thurgovie)
+    - [Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes](#architecture-des-systèmes-dinformation-pour-un-extrait-des-poursuites-harmonisé-au-niveau-suisse-fondé-sur-des-données-décentralisées-des-cantons-et-des-communes)
+  - [Exposés portails 14:00 - 15:30 Uhr](#exposés-portails-1400---1530-uhr)
+    - [Zielbild Registerdaten Natürliche Person ](#zielbild-registerdaten-natürliche-person)
+    - [Interopérabilité des portails grâce aux architectures de référence](#interopérabilité-des-portails-grâce-aux-architectures-de-référence)
+    - [Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables](#expérience-one-stop-et-once-only-grâce-à-des-portails-administratifs-interopérables)
+  - [Keynote 16:00 – 16:45 Uhr](#keynote-1600--1645-uhr)
+    - [FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne](#fitko--la-valeur-ajoutée-denterprise-architecture-et-genèse-de-larchitecture-it-en-allemagne)
+  - [Clôture 16:45 - 16:55 Uhr](#clôture-1645---1655-uhr)
 
 # Exposés
 ## Mots de bienvenue 09.30 – 09.50 heures
@@ -67,3 +82,41 @@ Quelle contribution les logiciels open source peuvent-ils apporter au défi de l
 ### Souveraineté numérique – analyse factuelle des alternatives à Microsoft 365
 Aperçu factuel des alternatives à M365 : aspects financiers, techniques, réglementaires et organisationnels dans le contexte de la souveraineté numérique – testés en pratique et centrés sur l'humain. 
 * [MLaw, Severin Kefer, Eraneos Switzerland AG](https://www.linkedin.com/in/severin-kefer/)
+## Débat après-midi 14:00 - 15:00
+### Débat 3 après-midi Souveraineté informatique (niveau : canton, commune ou ville)
+Comment l'architecture peut-elle contribuer à la souveraineté ?
+* [Fabian Ricklin, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
+## Atelier après-midi 14:00 - 15:30
+### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
+Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet.
+* [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
+* [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
+* [Biljana Mladenovic, Business Developer Mobilité multimodale, Office fédéral des transports OFT](https://www.linkedin.com/in/mladenovicb/)
+* [Rich Lutz, Office fédéral des transports OFT](https://www.linkedin.com/in/richardanielutz/)
+## Exposés Applications métier 14:00 - 15:30 Uhr
+### Applications métier alignées sur des architectures de référence
+Comment les architectures de référence DVS facilitent-elles la conception et la réalisation d'applications métier ? 
+* Groupe spécialisé ANS Architectures de référence
+### Du formulaire à la gestion des démarches : architecture du guichet unique numérique du canton de Thurgovie
+Comment transformer les formulaires en ligne cantonaux et communaux en un guichet unique commun pour les prestations ? La présentation montre comment nous pensons les processus de bout en bout avec une gestion des dossiers, clarifions les responsabilités entre le canton et les communes et établissons une gouvernance pour une numérisation durable.
+* [Charles Chojnowski, Amt für Informatik, canton de Thurgovie](https://www.linkedin.com/in/dontbelate/)
+* [Nicole Sigrist, Kompetenzzentrum Digitale Verwaltung canton de Thurgovie](https://www.linkedin.com/in/nicole-sigrist-335733152/)
+### Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes
+Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungskreis des angefragten Betreibungsamts und gibt somit ein unvollständiges Bild der Betreibungsgeschichte einer Zielperson ab. Mit dem neuen BRA CH Dienst werden die Betreibungsdaten einer Person aus genau den Betreibungsämtern zusammengestellt, die für eine Auskunft relevant sind (aktuell gibt es 347 Betreibungsämter). Damit wird eine umfassende und lückenlose Betreibungsauskunft ermöglicht. 
+* [Marc Zweiacker, Bridgehouse Sàrl](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
+## Exposés portails 14:00 - 15:30 Uhr
+### Zielbild Registerdaten Natürliche Person 	
+* [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
+* [Patrick Mäschli CTO Ville de Bienne](https://www.linkedin.com/in/pmaeschli/)
+* [José Knaack Canton Genève](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
+### Interopérabilité des portails grâce aux architectures de référence
+* Groupe spécialisé du groupe de travail de l’ANS Architecture Interopérabilité des portails
+### Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables
+Conformément à la loi sur le délestage des entreprises (LDE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels.
+* [Alexander Kämpfer, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
+## Keynote 16:00 – 16:45 Uhr 
+### FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne
+Avec la [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/), le Conseil de planification informatique a créé une organisation agile afin de coordonner et de faire avancer de manière ciblée la numérisation de l'administration publique. En effet, la Confédération et les Länder sont unanimes : l'administration allemande doit devenir un leader dans le domaine de la numérisation.
+* [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
+## Clôture 16:45 - 16:55 Uhr
+* Groupe de travail de l’ANS Architecture

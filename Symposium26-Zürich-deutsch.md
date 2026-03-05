@@ -15,6 +15,21 @@
     - [Souverän durch Automation – warum Architektur der Schlüssel zur digitalen Transformation ist](#souverän-durch-automation--warum-architektur-der-schlüssel-zur-digitalen-transformation-ist)
     - [Open Source Software als eine Säule der digitalen Souveränität](#open-source-software-als-eine-säule-der-digitalen-souveränität)
     - [Digitale Souveränität – Faktenbasierte Analyse zu Alternativen von M365](#digitale-souveränität--faktenbasierte-analyse-zu-alternativen-von-m365)
+  - [Debatten Nachmittag 14:00 - 15:00](#debatten-nachmittag-1400---1500)
+    - [Debatte 3 Souveränität der Informatik (Ebene: Kanton, Gemeinde oder Stadt)](#debatte-3-souveränität-der-informatik-ebene-kanton-gemeinde-oder-stadt)
+  - [Workshops Nachmittag 14:00 - 15:30](#workshops-nachmittag-1400---1530)
+    - [Workshop 3 Datenräume Referenzarchitektur – Praxistransfer](#workshop-3-datenräume-referenzarchitektur--praxistransfer)
+  - [Vorträge Fachanwendungen 14:00 - 15:30 Uhr](#vorträge-fachanwendungen-1400---1530-uhr)
+    - [Fachanwendungen auf Basis von Referenzarchitekturen](#fachanwendungen-auf-basis-von-referenzarchitekturen)
+    - [Vom Formular zur Vorgangsverwaltung: Architektur für den digitalen One‑Stop‑Shop im Kanton Thurgau](#vom-formular-zur-vorgangsverwaltung-architektur-für-den-digitalen-onestopshop-im-kanton-thurgau)
+    - [IT-Architektur für eine schweizweite Betreibungsauskunft aus dezentralen Datenbeständen in den Kantonen und Gemeinden](#it-architektur-für-eine-schweizweite-betreibungsauskunft-aus-dezentralen-datenbeständen-in-den-kantonen-und-gemeinden)
+  - [Vorträge Portale 14:00 - 15:30 Uhr](#vorträge-portale-1400---1530-uhr)
+    - [Zielbild Registerdaten Natürliche Person ](#zielbild-registerdaten-natürliche-person)
+    - [Interoperable Portale dank Referenzarchitekturen](#interoperable-portale-dank-referenzarchitekturen)
+    - [One-Stop- und Once-Only-Experience dank interoperablen Behördenportalen](#one-stop--und-once-only-experience-dank-interoperablen-behördenportalen)
+  - [Keynote 16:00 – 16:45 Uhr](#keynote-1600--1645-uhr)
+    - [FITKO Mehrwert Enterprise Architektur, Geschichte der Deutschland-Architektur](#fitko-mehrwert-enterprise-architektur-geschichte-der-deutschland-architektur)
+  - [Abschluss 16:45 - 16:55 Uhr](#abschluss-1645---1655-uhr)
 
 # Beiträge
 ## Begrüssung 09.30 – 09.50 Uhr
@@ -66,3 +81,41 @@ Was kann Open Source Software zur Herausforderung der digitalen Souveränität b
 ### Digitale Souveränität – Faktenbasierte Analyse zu Alternativen von M365
 Faktenbasierter Überblick zu Alternativen zu M365: finanzielle, technische, regulatorische und organisatorische Aspekte im Kontext digitaler Souveränität – praxisnah getestet und menschenzentriert. 
 * [MLaw, Severin Kefer, Eraneos Switzerland AG](https://www.linkedin.com/in/severin-kefer/)
+## Debatten Nachmittag 14:00 - 15:00
+### Debatte 3 Souveränität der Informatik (Ebene: Kanton, Gemeinde oder Stadt)
+Wie kann die Architektur zur Souveränität beitragen?
+* [Fabian Ricklin, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
+## Workshops Nachmittag 14:00 - 15:30
+### Workshop 3 Datenräume Referenzarchitektur – Praxistransfer
+Die Anlaufstelle Datenökosystem Schweiz hat die Referenzarchitektur für Datenräume in der Schweiz entwickelt. Im Workshop diskutieren wir die Referenzarchitektur und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
+* [Felix Gille, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
+* [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
+* [Biljana Mladenovic, Business Developer Multimodale Mobilität, Bundesamt für Verkehr BAV](https://www.linkedin.com/in/mladenovicb/)
+* [Rich Lutz, Bundesamt für Verkehr BAV](https://www.linkedin.com/in/richardanielutz/)
+## Vorträge Fachanwendungen 14:00 - 15:30 Uhr
+### Fachanwendungen auf Basis von Referenzarchitekturen
+Wie erleichtern die DVS Referenzarchitekturen die Konzeption und den Bau von Fachanwendungen? 
+* Vertiefungsgruppe DVS Referenzarchitekturen
+### Vom Formular zur Vorgangsverwaltung: Architektur für den digitalen One‑Stop‑Shop im Kanton Thurgau
+Wie wird aus kantonalen und kommunalen Online-Formularen ein gemeinsamer One‑Stop‑Shop für Dienstleistungen? Der Vortrag zeigt, wie wir mit einer Vorgangsverwaltung Prozesse Ende‑zu‑Ende denken, Zuständigkeiten zwischen Kanton und Gemeinden klären und Governance für eine nachhaltige Digitalisierung etablieren. 
+* [Charles Chojnowski, Amt für Informatik, Kanton Thurgau](https://www.linkedin.com/in/dontbelate/)
+* [Nicole Sigrist, Kompetenzzentrum Digitale Verwaltung Kanton Thurgau](https://www.linkedin.com/in/nicole-sigrist-335733152/)
+### IT-Architektur für eine schweizweite Betreibungsauskunft aus dezentralen Datenbeständen in den Kantonen und Gemeinden
+Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungskreis des angefragten Betreibungsamts und gibt somit ein unvollständiges Bild der Betreibungsgeschichte einer Zielperson ab. Mit dem neuen BRA CH Dienst werden die Betreibungsdaten einer Person aus genau den Betreibungsämtern zusammengestellt, die für eine Auskunft relevant sind (aktuell gibt es 347 Betreibungsämter). Damit wird eine umfassende und lückenlose Betreibungsauskunft ermöglicht. 
+* [Marc Zweiacker, Bridgehouse GmbH](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
+## Vorträge Portale 14:00 - 15:30 Uhr
+### Zielbild Registerdaten Natürliche Person 	
+* [Daniel Keller, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/daniel-keller-591b27240/)
+* [Patrick Mäschli CTO Stadt Biel](https://www.linkedin.com/in/pmaeschli/)
+* [José Knaack Kanton Genf](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
+### Interoperable Portale dank Referenzarchitekturen
+* Vertiefungsgruppe DVS Interoperable Portale
+### One-Stop- und Once-Only-Experience dank interoperablen Behördenportalen
+Gemäss Unternehmensantlastungsgesetz UEG kann die Bundeskanzlei Standards für die Interoperabilität von Behördenportalen als verbindlich erklären. Der Vortrag informiert über die Kriterien zur Auswahl von geeigneten Standards und die aktuelle Kandidatenliste. 
+* [Alexander Kämpfer, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
+## Keynote 16:00 – 16:45 Uhr 
+### FITKO Mehrwert Enterprise Architektur, Geschichte der Deutschland-Architektur
+Mit der [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/) hat der  IT-Planungsrat eine agile Organisation geschaffen, um die Digitalisierung der öffentlichen Verwaltung zielgerichtet zu koordinieren und voranzutreiben. Denn Bund und Länder sind sich einig: Deutschlands Verwaltung soll zu einem Spitzenreiter im Bereich der Digitalisierung werden.
+* [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
+## Abschluss 16:45 - 16:55 Uhr
+* DVS Arbeitsgruppe Architektur
