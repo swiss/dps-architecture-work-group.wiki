@@ -44,13 +44,13 @@
 |               |                           |  |                |  |                    |  |                  |
 | 09:00 – 09:30 | Registration              |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 09:30 – 09:50 | Mots de bienvenue         |  |                |  |                    |  |                  |
+| 09:30 – 09:50 | [Mots de bienvenue](Symposium26-Zurich-fran%C3%A7ais#mots-de-bienvenue-0930--0950-heures)         |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 09:50 – 10:30 | Round Table               |  |                |  |                    |  |                  |
+| 09:50 – 10:30 | [Round Table](Symposium26-Zurich-fran%C3%A7ais#round-table-0950-1030-heures-de-la-coordination-%C3%A0-la-co-cr%C3%A9ation--repenser-larchitecture-dentreprise-publique)               |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
 | 10:30 – 11:00 | Pause                     |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 11:00 – 11:30 | Gestion d'Architecture 1  |  | Souveraineté 1 |  | Atelier 1 matinée  |  | Débat 1 matinée  |
+| 11:00 – 11:30 | Gestion d'Architecture 1  |  | Souveraineté 1 |  | Atelier 1 matinée  |  | [Débat 1 matinée](Symposium26-Zurich-fran%C3%A7ais#debat-1100--1200-heures-organizational-id)  |
 |               |                           |  |                |  |                    |  |                  |
 | 11:30 – 12:00 | Gestion d'Architecture 2  |  | Souveraineté 2 |  | Atelier 1 matinée  |  | Débat 1 matinée  |
 |               |                           |  |                |  |                    |  |                  |
