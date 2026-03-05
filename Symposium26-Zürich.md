@@ -9,7 +9,7 @@
 |               |                           |  |                |  |                      |  |                     |
 | 09:00 – 09:30 | Registrierung             |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 09:30 – 09:50 | [Begrüssung](Symposium26-Zürich-deutsch.md#begrüssung-0930--0950-uhr)                |  |                |  |                      |  |                     |
+| 09:30 – 09:50 | [Begrüssung](#programm-symposium26-zürich-deutsch#begrüssung-0930--0950-uhr)                |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
 | 09:50 – 10:30 | Round Table               |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
