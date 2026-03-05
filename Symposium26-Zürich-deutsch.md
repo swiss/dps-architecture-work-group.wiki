@@ -16,7 +16,6 @@
     - [Open Source Software als eine Säule der digitalen Souveränität](#open-source-software-als-eine-säule-der-digitalen-souveränität)
     - [Digitale Souveränität – Faktenbasierte Analyse zu Alternativen von M365](#digitale-souveränität--faktenbasierte-analyse-zu-alternativen-von-m365)
 
-
 # Beiträge
 ## Begrüssung 09.30 – 09.50 Uhr
 * [Peppino Giarritta, Digitale Verwaltung Schweiz](https://www.linkedin.com/in/peppino-giarritta-19162588/)
@@ -30,7 +29,7 @@ Dieser Round Table bringt Vertreterinnen und Vertreter des Bundes und der Kanton
 * [Stéphane Schwab, Kanton Freiburg](https://www.linkedin.com/in/schwabs/)
 * [Olivier Baujard, Kanton Genf](https://www.linkedin.com/in/olivier-baujard-1673a57/)
 ## Debatten Vormittag 11:00 - 13:00
-### Debatte 1 «Organizational ID» 
+### Debatte 1 «Organizational ID»
 «Organizational ID» – respektive der Ausbau der Basisdienste mit semantischer Information zu Handlungsbevollmächtigungen und eine zur Verfügungstellung entsprechend nutzbarer Nachweise
 * [Christian Heimann, Bundesamt für Polizei, fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
 ### Debatte 2 Architektur zentral oder dezentral

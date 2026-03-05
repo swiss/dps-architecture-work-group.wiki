@@ -2,7 +2,7 @@
   - [Mots de bienvenue 09.30 – 09.50 heures](#mots-de-bienvenue-0930--0950-heures)
   - [Round Table 09.50 –10.30 heures De la coordination à la co-création :](#round-table-0950-1030-heures-de-la-coordination-à-la-co-création)
   - [Débats matinée 11.00 – 13.00 heures](#débats-matinée-1100--1300-heures)
-    - [Débat 1 «Organizational ID»](#débat-1-organizational-id)
+    - [Débat 1 « Organizational ID »](#débat-1--organizational-id-)
     - [Débat 2 Architecture centralisée ou décentralisée](#débat-2-architecture-centralisée-ou-décentralisée)
   - [Ateliers matinée 11:00 - 13:00](#ateliers-matinée-1100---1300)
     - [Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M](#atelier-1-20-ans-de-swissdec--les-clés-du-succès-de-notre-écosystème-un-modèle-pour-les-écosystèmes-numériques-en-communication-m2m)
@@ -30,7 +30,7 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 * [Olivier Baujard, Canton de Genève](https://www.linkedin.com/in/olivier-baujard-1673a57/)
 
 ## Débats matinée 11.00 – 13.00 heures 
-### Débat 1 «Organizational ID» 
+### Débat 1 « Organizational ID » 
 « Organizational ID » – enrichissement des services de base par des informations sémantiques sur les délégations de pouvoirs et fourniture de preuves vérifiables et réutilisables
 * [Christian Heimann, Office fédéral de la Police fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
 ### Débat 2 Architecture centralisée ou décentralisée
