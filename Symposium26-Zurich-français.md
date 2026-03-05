@@ -24,7 +24,7 @@
     - [Du formulaire à la gestion des démarches : architecture du guichet unique numérique du canton de Thurgovie](#du-formulaire-à-la-gestion-des-démarches--architecture-du-guichet-unique-numérique-du-canton-de-thurgovie)
     - [Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes](#architecture-des-systèmes-dinformation-pour-un-extrait-des-poursuites-harmonisé-au-niveau-suisse-fondé-sur-des-données-décentralisées-des-cantons-et-des-communes)
   - [Exposés portails 14:00 - 15:30 Uhr](#exposés-portails-1400---1530-uhr)
-    - [Zielbild Registerdaten Natürliche Person ](#zielbild-registerdaten-natürliche-person)
+    - [Vision cible des données de registre des personnes physiques ](#vision-cible-des-données-de-registre-des-personnes-physiques)
     - [Interopérabilité des portails grâce aux architectures de référence](#interopérabilité-des-portails-grâce-aux-architectures-de-référence)
     - [Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables](#expérience-one-stop-et-once-only-grâce-à-des-portails-administratifs-interopérables)
   - [Keynote 16:00 – 16:45 Uhr](#keynote-1600--1645-uhr)
@@ -105,7 +105,7 @@ Comment transformer les formulaires en ligne cantonaux et communaux en un guiche
 Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungskreis des angefragten Betreibungsamts und gibt somit ein unvollständiges Bild der Betreibungsgeschichte einer Zielperson ab. Mit dem neuen BRA CH Dienst werden die Betreibungsdaten einer Person aus genau den Betreibungsämtern zusammengestellt, die für eine Auskunft relevant sind (aktuell gibt es 347 Betreibungsämter). Damit wird eine umfassende und lückenlose Betreibungsauskunft ermöglicht. 
 * [Marc Zweiacker, Bridgehouse Sàrl](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
 ## Exposés portails 14:00 - 15:30 Uhr
-### Zielbild Registerdaten Natürliche Person 	
+### Vision cible des données de registre des personnes physiques 	
 * [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 * [Patrick Mäschli CTO Ville de Bienne](https://www.linkedin.com/in/pmaeschli/)
 * [José Knaack Canton Genève](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
