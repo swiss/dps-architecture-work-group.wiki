@@ -25,17 +25,17 @@
 |               |                           |  |                |  |                      |  |                     |
 | 13:00 – 14:00 | Mittagspause & Networking |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 14:00 – 14:30 | Fachanwendungen 1         |  | Portale 1      |  | Debatte Nachmittag   |  | Workshop Nachmittag |
+| 14:00 – 14:30 | [Fachanwendungen 1](Symposium26-Z%C3%BCrich-deutsch#fachanwendungen-auf-basis-von-referenzarchitekturen)         |  | [Portale 1](Symposium26-Z%C3%BCrich-deutsch#zielbild-registerdaten-nat%C3%BCrliche-person)      |  | [Workshop 3 Nachmittag](Symposium26-Z%C3%BCrich-deutsch#workshop-3-datenr%C3%A4ume-referenzarchitektur--praxistransfer) |  | [Debatte 3 Nachmittag](Symposium26-Z%C3%BCrich-deutsch#debatte-3-souver%C3%A4nit%C3%A4t-der-informatik-ebene-kanton-gemeinde-oder-stadt) |
 |               |                           |  |                |  |                      |  |                     |
-| 14:30 – 15:00 | Fachanwendungen 2         |  | Portale 2      |  | Debatte Nachmittag   |  | Workshop Nachmittag |
+| 14:30 – 15:00 | [Fachanwendungen 2](Symposium26-Z%C3%BCrich-deutsch#vom-formular-zur-vorgangsverwaltung-architektur-f%C3%BCr-den-digitalen-onestopshop-im-kanton-thurgau)         |  | [Portale 2](Symposium26-Z%C3%BCrich-deutsch#interoperable-portale-dank-referenzarchitekturen)      |  | Workshop 3 Nachmittag |  | Debatte 3 Nachmittag |
 |               |                           |  |                |  |                      |  |                     |
-| 15:00 – 15:30 | Fachanwendungen 3         |  | Portale 3      |  | Debatte Nachmittag   |  | Workshop Nachmittag |
+| 15:00 – 15:30 | [Fachanwendungen 3](Symposium26-Z%C3%BCrich-deutsch#it-architektur-f%C3%BCr-eine-schweizweite-betreibungsauskunft-aus-dezentralen-datenbest%C3%A4nden-in-den-kantonen-und-gemeinden)         |  | [Portale 3](Symposium26-Z%C3%BCrich-deutsch#one-stop--und-once-only-experience-dank-interoperablen-beh%C3%B6rdenportalen)      |  | Workshop 3 Nachmittag |  |   |
 |               |                           |  |                |  |                      |  |                     |
 | 15:30 – 16:00 | Pause                     |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 16:00 – 16:45 | Keynote                   |  |                |  |                      |  |                     |
+| 16:00 – 16:45 | [Keynote](Symposium26-Z%C3%BCrich-deutsch#fitko-mehrwert-enterprise-architektur-geschichte-der-deutschland-architektur)                   |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 16:45 – 17:00 | Abschluss                 |  |                |  |                      |  |                     |
+| 16:45 – 17:00 | [Abschluss](Symposium26-Z%C3%BCrich-deutsch#abschluss-1645---1655-uhr)                 |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
 | 17:00 – 18:00 | Apéro & Networking        |
 # Programme [[Symposium26 Zurich français]]
@@ -60,17 +60,17 @@
 |               |                           |  |                |  |                    |  |                  |
 | 13:00 – 14:00 | Mittagspause & Networking |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 14:00 – 14:30 | Applications métier 1     |  | Portails 1     |  | Atelier après-midi |  | Débat après-midi |
+| 14:00 – 14:30 | [Applications métier 1](Symposium26-Zurich-fran%C3%A7ais#applications-m%C3%A9tier-align%C3%A9es-sur-des-architectures-de-r%C3%A9f%C3%A9rence)     |  | [Portails 1](Symposium26-Zurich-fran%C3%A7ais#vision-cible-des-donn%C3%A9es-de-registre-des-personnes-physiques)     |  | [Atelier 3 après-midi](Symposium26-Zurich-fran%C3%A7ais#atelier-3-apr%C3%A8s-midi-architecture-de-r%C3%A9f%C3%A9rence-des-espaces-de-donn%C3%A9es--transfert-vers-la-pratique) |  | [Débat 3 après-midi](Symposium26-Zurich-fran%C3%A7ais#d%C3%A9bat-3-apr%C3%A8s-midi-souverainet%C3%A9-informatique-niveau--canton-commune-ou-ville) |
 |               |                           |  |                |  |                    |  |                  |
-| 14:30 – 15:00 | Applications métier 2     |  | Portails 2     |  | Atelier après-midi |  | Débat après-midi |
+| 14:30 – 15:00 | [Applications métier 2](Symposium26-Zurich-fran%C3%A7ais#du-formulaire-%C3%A0-la-gestion-des-d%C3%A9marches--architecture-du-guichet-unique-num%C3%A9rique-du-canton-de-thurgovie)     |  | [Portails 2](Symposium26-Zurich-fran%C3%A7ais#interop%C3%A9rabilit%C3%A9-des-portails-gr%C3%A2ce-aux-architectures-de-r%C3%A9f%C3%A9rence)     |  | Atelier 3 après-midi |  | Débat 3 après-midi |
 |               |                           |  |                |  |                    |  |                  |
-| 15:00 – 15:30 | Applications métier 3     |  | Portails 3     |  | Atelier après-midi |  | Débat après-midi |
+| 15:00 – 15:30 | [Applications métier 3](Symposium26-Zurich-fran%C3%A7ais#architecture-des-syst%C3%A8mes-dinformation-pour-un-extrait-des-poursuites-harmonis%C3%A9-au-niveau-suisse-fond%C3%A9-sur-des-donn%C3%A9es-d%C3%A9centralis%C3%A9es-des-cantons-et-des-communes)     |  | [Portails 3](Symposium26-Zurich-fran%C3%A7ais#exp%C3%A9rience-one-stop-et-once-only-gr%C3%A2ce-%C3%A0-des-portails-administratifs-interop%C3%A9rables)     |  | Atelier 3 après-midi |  |                    |
 |               |                           |  |                |  |                    |  |                  |
 | 15:30 – 16:00 | Pause                     |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 16:00 – 16:45 | Keynote                   |  |                |  |                    |  |                  |
+| 16:00 – 16:45 | [Keynote](Symposium26-Zurich-fran%C3%A7ais#fitko--la-valeur-ajout%C3%A9e-denterprise-architecture-et-gen%C3%A8se-de-larchitecture-it-en-allemagne)                   |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 16:45 – 17:00 | Clôture                   |  |                |  |                    |  |                  |
+| 16:45 – 17:00 | [Clôture](Symposium26-Zurich-fran%C3%A7ais#cl%C3%B4ture-1645---1655-uhr)                   |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
 | 17:00 – 18:00 | Apéro & Networking        |
 
