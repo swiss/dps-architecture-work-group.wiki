@@ -11,11 +11,11 @@
 |               |                           |  |                |  |                      |  |                     |
 | 09:30 – 09:50 | [Begrüssung](Symposium26-Z%C3%BCrich-deutsch#begr%C3%BCssung-0930--0950-uhr)                |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 09:50 – 10:30 | Round Table               |  |                |  |                      |  |                     |
+| 09:50 – 10:30 | [Round Table](Symposium26-Z%C3%BCrich-deutsch#round-table-0950-1030-uhr-von-der-koordination-zur-gemeinsamen-gestaltung-die-unternehmensarchitektur-%C3%B6ffentlicher-organisationen-neu-denken)               |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
 | 10:30 – 11:00 | Pause                     |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 11:00 – 11:30 | Architektur Management 1  |  | Souveränität 1 |  | Workshop 1 Vormittag |  | Debatte 1 Vormittag |
+| 11:00 – 11:30 | Architektur Management 1  |  | Souveränität 1 |  | Workshop 1 Vormittag |  | [Debatte 1 Vormittag](Symposium26-Z%C3%BCrich-deutsch#debatte-1100--1200-uhr-organizational-id) |
 |               |                           |  |                |  |                      |  |                     |
 | 11:30 – 12:00 | Architektur Management 2  |  | Souveränität 2 |  | Workshop 1 Vormittag |  | Debatte 1 Vormittag |
 |               |                           |  |                |  |                      |  |                     |
