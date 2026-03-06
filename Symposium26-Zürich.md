@@ -1,9 +1,9 @@
-- [Programm \[\[Symposium26 Zürich deutsch\]\]](#programm-symposium26-zürich-deutsch)
-- [Programme \[\[Symposium26 Zurich français\]\]](#programme-symposium26-zurich-français)
+- [Programm Architektursymposium Zürich](#programm-architektursymposium-zürich)
+- [Programme Symposium sur l'Architecture, Zurich](#programme-symposium-sur-larchitecture-zurich)
 - [Anmeldung](#anmeldung)
 - [Inscription](#inscription)
 
-# Programm [[Symposium26 Zürich deutsch]]
+# Programm Architektursymposium Zürich
 | Uhrzeit       | XL Space                  |  | Space          |  | Space                |  | Space               |
 |---------------|---------------------------|--|----------------|--|----------------------|--|---------------------|
 |               |                           |  |                |  |                      |  |                     |
@@ -15,11 +15,11 @@
 |               |                           |  |                |  |                      |  |                     |
 | 10:30 – 11:00 | Pause                     |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
-| 11:00 – 11:30 | [Architektur Management 1](Symposium26-Z%C3%BCrich-deutsch#architekturmanagement-zh)  |  | [Souveränität 1](Symposium26-Z%C3%BCrich-deutsch#souver%C3%A4n-durch-automation--warum-architektur-der-schl%C3%BCssel-zur-digitalen-transformation-ist) |  | [Workshop 1 Vormittag](Symposium26-Z%C3%BCrich-deutsch#workshop-1-20-jahre-swissdec-erfolgsfaktoren-unseres-%C3%B6kosystems-als-blueprint-f%C3%BCr-digitale-%C3%B6kosysteme-in-der-m2m-kommunikation) |  | [Debatte 1 Vormittag](Symposium26-Z%C3%BCrich-deutsch#debatte-1-organizational-id) |
+| 11:00 – 11:30 | [Architekturmanagement 1](Symposium26-Z%C3%BCrich-deutsch#architekturmanagement-zh)  |  | [Souveränität 1](Symposium26-Z%C3%BCrich-deutsch#souver%C3%A4n-durch-automation--warum-architektur-der-schl%C3%BCssel-zur-digitalen-transformation-ist) |  | [Workshop 1 Vormittag](Symposium26-Z%C3%BCrich-deutsch#workshop-1-20-jahre-swissdec-erfolgsfaktoren-unseres-%C3%B6kosystems-als-blueprint-f%C3%BCr-digitale-%C3%B6kosysteme-in-der-m2m-kommunikation) |  | [Debatte 1 Vormittag](Symposium26-Z%C3%BCrich-deutsch#debatte-1-organizational-id) |
 |               |                           |  |                |  |                      |  |                     |
-| 11:30 – 12:00 | [Architektur Management 2](Symposium26-Z%C3%BCrich-deutsch#das-capabilities-management-in-die-architekturvision-2050-integrieren)  |  | [Souveränität 2](Symposium26-Z%C3%BCrich-deutsch#open-source-software-als-eine-s%C3%A4ule-der-digitalen-souver%C3%A4nit%C3%A4t) |  | Workshop 1 Vormittag |  | Debatte 1 Vormittag |
+| 11:30 – 12:00 | [Architekturmanagement 2](Symposium26-Z%C3%BCrich-deutsch#das-capabilities-management-in-die-architekturvision-2050-integrieren)  |  | [Souveränität 2](Symposium26-Z%C3%BCrich-deutsch#open-source-software-als-eine-s%C3%A4ule-der-digitalen-souver%C3%A4nit%C3%A4t) |  | Workshop 1 Vormittag |  | Debatte 1 Vormittag |
 |               |                           |  |                |  |                      |  |                     |
-| 12:00 – 12:30 | [Architektur Management 3](Symposium26-Z%C3%BCrich-deutsch#referenzarchitekturen-dvs)  |  | [Souveränität 3](Symposium26-Z%C3%BCrich-deutsch#digitale-souver%C3%A4nit%C3%A4t--faktenbasierte-analyse-zu-alternativen-von-m365) |  | [Workshop 2 Vormittag](Symposium26-Z%C3%BCrich-deutsch#workshop-2-interoperabilit%C3%A4t-durch-data-fabrics) |  | [Debatte 2 Vormittag](Symposium26-Z%C3%BCrich-deutsch#debatte-2-architektur-zentral-oder-dezentral) |
+| 12:00 – 12:30 | [Architekturmanagement 3](Symposium26-Z%C3%BCrich-deutsch#referenzarchitekturen-dvs)  |  | [Souveränität 3](Symposium26-Z%C3%BCrich-deutsch#digitale-souver%C3%A4nit%C3%A4t--faktenbasierte-analyse-zu-alternativen-von-m365) |  | [Workshop 2 Vormittag](Symposium26-Z%C3%BCrich-deutsch#workshop-2-interoperabilit%C3%A4t-durch-data-fabrics) |  | [Debatte 2 Vormittag](Symposium26-Z%C3%BCrich-deutsch#debatte-2-architektur-zentral-oder-dezentral) |
 |               |                           |  |                |  |                      |  |                     |
 | 12:30 – 13:00 | Mittagspause & Networking |  |                |  | Workshop 2 Vormittag |  | Debatte 2 Vormittag |
 |               |                           |  |                |  |                      |  |                     |
@@ -38,7 +38,7 @@
 | 16:45 – 17:00 | [Abschluss](Symposium26-Z%C3%BCrich-deutsch#abschluss-1645---1655-uhr)                 |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
 | 17:00 – 18:00 | Apéro & Networking        |
-# Programme [[Symposium26 Zurich français]]
+# Programme Symposium sur l'Architecture, Zurich
 | Heures        | XL Space                  |  | Space          |  | Space              |  | Space            |
 |---------------|---------------------------|--|----------------|--|--------------------|--|------------------|
 |               |                           |  |                |  |                    |  |                  |
