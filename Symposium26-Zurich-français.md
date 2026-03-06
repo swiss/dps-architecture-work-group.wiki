@@ -33,8 +33,8 @@
 
 # Exposés
 ## Mots de bienvenue 09.30 – 09.50 heures
-* [Peppino Giarritta, Administration numérique suisse (ANS)](https://www.linkedin.com/in/peppino-giarritta-19162588/)
-* [Alexander Barclay, Chancellerie fédérale Secteur Transformation numérique et gouvernance de l'informatique (ChF-TNI)](https://www.linkedin.com/in/barclayalexander/)
+* [Peppino Giarritta, Chargé de mission de la Confédération et des cantons auprès de l'Administration numérique suisse (ANS)](https://www.linkedin.com/in/peppino-giarritta-19162588/)
+* [Alexander Barclay, Responsable pour la transformation et interopérabilité et délégué adjoint chez Chancellerie fédérale Secteur Transformation numérique et gouvernance de l'informatique (ChF-TNI)](https://www.linkedin.com/in/barclayalexander/)
 ## Round Table 09.50 –10.30 heures De la coordination à la co-création :
 repenser l’architecture d’entreprise publique
 Cette table ronde réunira des représentant·es de la Confédération et des cantons pour explorer les conditions favorisant une co-création des architectures publiques. Il s’agira d’échanger sur les cultures et les méthodes qui influencent la conception de solutions partagées. L’objectif : identifier ensemble des pistes concrètes et des chantiers communs pour une architecture publique réellement collaborative. 
