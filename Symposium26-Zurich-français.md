@@ -39,16 +39,16 @@
 repenser l’architecture d’entreprise publique
 
 Cette table ronde réunira des représentant·es de la Confédération et des cantons pour explorer les conditions favorisant une co-création des architectures publiques. Il s’agira d’échanger sur les cultures et les méthodes qui influencent la conception de solutions partagées. L’objectif : identifier ensemble des pistes concrètes et des chantiers communs pour une architecture publique réellement collaborative
-* [Karen Dijkstra, ChF-TNI](https://www.linkedin.com/in/karen-dijkstra/)
-* [Martine Margairaz, Canton de Neuchâtel](https://www.linkedin.com/in/martine-margairaz-89844a/)
-* [Pascal Hallard, Canton de Vaud](https://www.linkedin.com/in/pascalhallard/)
-* [Stéphane Schwab, Canton de Fribourg](https://www.linkedin.com/in/schwabs/)
-* [Olivier Baujard, Canton de Genève](https://www.linkedin.com/in/olivier-baujard-1673a57/)
+* [Karen Dijkstra, Enterprise Architect ChF-TNI](https://www.linkedin.com/in/karen-dijkstra/)
+* [Martine Margairaz, Cheffe du service informatique de l’entité neuchâteloise (SIEN), Canton de Neuchâtel](https://www.linkedin.com/in/martine-margairaz-89844a/)
+* [Pascal Hallard, Architecte d'Entreprise, Canton de Vaud](https://www.linkedin.com/in/pascalhallard/)
+* [Stéphane Schwab, Head of eGovernment Secretary at Etat de Fribourg,Canton de Fribourg](https://www.linkedin.com/in/schwabs/)
+* [Olivier Baujard, Responsable du Service de Gouvernance chez Office Cantonal des Systèmes d’Information et du Numérique, Canton de Genève](https://www.linkedin.com/in/olivier-baujard-1673a57/)
 
 ## Débats matinée 11.00 – 13.00 heures 
 ### Débat 1 « Organizational ID » 
 « Organizational ID » – enrichissement des services de base par des informations sémantiques sur les délégations de pouvoirs et fourniture de preuves vérifiables et réutilisables
-* [Christian Heimann, Office fédéral de la Police fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
+* [Christian Heimann, Fachspezialist E-ID, Office fédéral de la Police fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
 ### Débat 2 Architecture centralisée ou décentralisée
 Quelle architecture permet de mieux répondre aux trois niveaux étatiques et aux exigences de numérisation telles que Once-Only et OneStop ?
 * Groupe spécialisé ANS Architectures de référence
@@ -87,7 +87,7 @@ Aperçu factuel des alternatives à M365 : aspects financiers, techniques, régl
 ## Débat après-midi 14:00 - 15:00
 ### Débat 3 après-midi Souveraineté informatique (niveau : canton, commune ou ville)
 Comment l'architecture peut-elle contribuer à la souveraineté ?
-* [Fabian Ricklin, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
+* [Fabian Ricklin, Fachgruppe Sourcing & Coud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Atelier après-midi 14:00 - 15:30
 ### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
 Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet
@@ -110,7 +110,7 @@ Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungs
 ### Vision cible des données de registre des personnes physiques 	
 * [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 * [Patrick Mäschli CTO Ville de Bienne](https://www.linkedin.com/in/pmaeschli/)
-* [José Knaack Canton Genève](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
+* [José Knaack, Enerprise Architect, Canton Genève](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
 ### Interopérabilité des portails grâce aux architectures de référence
 * Groupe spécialisé du groupe de travail de l’ANS Architecture Interopérabilité des portails
 ### Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables

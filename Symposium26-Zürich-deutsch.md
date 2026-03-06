@@ -39,15 +39,15 @@
 Die Unternehmensarchitektur öffentlicher Organisationen neu denken
 
 Dieser Round Table bringt Vertreterinnen und Vertreter des Bundes und der Kantone zusammen, um die Bedingungen zu erkunden, die eine Ko-Kreation öffentlicher Architekturen begünstigen. Es geht darum, die Kulturen und Methoden auszutauschen, die den Entwurf gemeinsamer Lösungen beeinflussen. Das Ziel: gemeinsam konkrete Ansätze und gemeinsame Handlungsfelder für eine wirklich kollaborative öffentliche Architektur zu identifizieren
-* [Karen Dijkstra, BK-DTI](https://www.linkedin.com/in/karen-dijkstra/)
-* [Martine Margairaz, Kanton Neuenburg](https://www.linkedin.com/in/martine-margairaz-89844a/)
-* [Pascal Hallard, Kanton Waadt](https://www.linkedin.com/in/pascalhallard/)
-* [Stéphane Schwab, Kanton Freiburg](https://www.linkedin.com/in/schwabs/)
-* [Olivier Baujard, Kanton Genf](https://www.linkedin.com/in/olivier-baujard-1673a57/)
+* [Karen Dijkstra, Enterprise Architect BK-DTI](https://www.linkedin.com/in/karen-dijkstra/)
+* [Martine Margairaz, Cheffe du service informatique de l’entité neuchâteloise (SIEN), Kanton Neuenburg](https://www.linkedin.com/in/martine-margairaz-89844a/)
+* [Pascal Hallard, Architecte d'Entreprise, Kanton Waadt](https://www.linkedin.com/in/pascalhallard/)
+* [Stéphane Schwab, Head of eGovernment Secretary at Etat de Fribourg,Kanton Freiburg](https://www.linkedin.com/in/schwabs/)
+* [Olivier Baujard, Responsable du Service de Gouvernance chez Office Cantonal des Systèmes d’Information et du Numérique, Kanton Genf](https://www.linkedin.com/in/olivier-baujard-1673a57/)
 ## Debatten Vormittag 11:00 - 13:00
 ### Debatte 1 «Organizational ID»
 «Organizational ID» – respektive der Ausbau der Basisdienste mit semantischer Information zu Handlungsbevollmächtigungen und eine zur Verfügungstellung entsprechend nutzbarer Nachweise
-* [Christian Heimann, Bundesamt für Polizei, fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
+* [Christian Heimann, Fachspezialist E-ID, Bundesamt für Polizei, fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
 ### Debatte 2 Architektur zentral oder dezentral
 Welche Architektur kann die 3 Staatsebenen mit den Digitalisierungsanforderungen wie Once-Only, OneStop besser erfüllen?  
 * Vertiefungsgruppe DVS Referenzarchitekturen
@@ -86,7 +86,7 @@ Faktenbasierter Überblick zu Alternativen zu M365: finanzielle, technische, reg
 ## Debatten Nachmittag 14:00 - 15:00
 ### Debatte 3 Souveränität der Informatik (Ebene: Kanton, Gemeinde oder Stadt)
 Wie kann die Architektur zur Souveränität beitragen?
-* [Fabian Ricklin, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
+* [Fabian Ricklin, Fachgruppe Sourcing & Coud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Workshops Nachmittag 14:00 - 15:30
 ### Workshop 3 Datenräume Referenzarchitektur – Praxistransfer
 Die Anlaufstelle Datenökosystem Schweiz hat die Referenzarchitektur für Datenräume in der Schweiz entwickelt. Im Workshop diskutieren wir die Referenzarchitektur und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen
@@ -109,7 +109,7 @@ Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungs
 ### Zielbild Registerdaten Natürliche Person 	
 * [Daniel Keller, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 * [Patrick Mäschli CTO Stadt Biel](https://www.linkedin.com/in/pmaeschli/)
-* [José Knaack Kanton Genf](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
+* [José Knaack Enerprise Architect, Kanton Genf](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
 ### Interoperable Portale dank Referenzarchitekturen
 * Vertiefungsgruppe DVS Interoperable Portale
 ### One-Stop- und Once-Only-Experience dank interoperablen Behördenportalen
