@@ -37,7 +37,8 @@
 * [Alexander Barclay, Responsable pour la transformation et interopérabilité et délégué adjoint chez Chancellerie fédérale Secteur Transformation numérique et gouvernance de l'informatique (ChF-TNI)](https://www.linkedin.com/in/barclayalexander/)
 ## Round Table 09.50 –10.30 heures De la coordination à la co-création :
 repenser l’architecture d’entreprise publique
-Cette table ronde réunira des représentant·es de la Confédération et des cantons pour explorer les conditions favorisant une co-création des architectures publiques. Il s’agira d’échanger sur les cultures et les méthodes qui influencent la conception de solutions partagées. L’objectif : identifier ensemble des pistes concrètes et des chantiers communs pour une architecture publique réellement collaborative. 
+
+Cette table ronde réunira des représentant·es de la Confédération et des cantons pour explorer les conditions favorisant une co-création des architectures publiques. Il s’agira d’échanger sur les cultures et les méthodes qui influencent la conception de solutions partagées. L’objectif : identifier ensemble des pistes concrètes et des chantiers communs pour une architecture publique réellement collaborative
 * [Karen Dijkstra, ChF-TNI](https://www.linkedin.com/in/karen-dijkstra/)
 * [Martine Margairaz, Canton de Neuchâtel](https://www.linkedin.com/in/martine-margairaz-89844a/)
 * [Pascal Hallard, Canton de Vaud](https://www.linkedin.com/in/pascalhallard/)
@@ -57,30 +58,31 @@ Swissdec orchestre un écosystème de 130 000 entreprises qui transmettent chaqu
 * [Thomas Bächler, Directeur Swissdec](https://www.linkedin.com/in/thomas-b%C3%A4chler-18bb8b135/)
 * [Marco Stettler, Chef de l'architecture technique Swissdec](https://www.linkedin.com/in/marco-stettler/)
 ### Atelier 2 Interopérabilité grâce aux Data Fabrics
-Comment les Data Fabrics peuvent accroître l'interopérabilité dans les architectures orientées services et ainsi contribuer à une administration numérique interconnectée. Les participant·es élaborent ensemble, sur la base d'un scénario exemple, un canvas qui permet de déterminer quelles conditions doivent être réunies et quelles opportunités/risques les Data Fabrics apportent pour l'approche GaaP (Government as a Platform) dans une architecture intégrale de l'Administration numérique suisse. 
+Comment les Data Fabrics peuvent accroître l'interopérabilité dans les architectures orientées services et ainsi contribuer à une administration numérique interconnectée. Les participant·es élaborent ensemble, sur la base d'un scénario exemple, un canvas qui permet de déterminer quelles conditions doivent être réunies et quelles opportunités/risques les Data Fabrics apportent pour l'approche GaaP (Government as a Platform) dans une architecture intégrale de l'Administration numérique suisse
 * [Florian Wahl, CTO Adminity](https://www.linkedin.com/company/adminity-ch)
 * [Leonardo Moretti, CEO Adminity](https://www.linkedin.com/company/adminity-ch)
 ## Exposés Gestion d'Architecture 11:00 - 12:30 Uhr
 ### Gestion d'Architecture ZH
 De la théorie à la mise en œuvre : comment l’architecture d’entreprise du Canton de Zurich construit l’avenir
-Aperçu du développement de l'architecture d'entreprise dans le canton de Zurich : ce qui a fonctionné, ce qui n'a pas fonctionné – et comment nous sommes aujourd'hui organisés sur le plan stratégique et organisationnel. 
+
+Aperçu du développement de l'architecture d'entreprise dans le canton de Zurich : ce qui a fonctionné, ce qui n'a pas fonctionné – et comment nous sommes aujourd'hui organisés sur le plan stratégique et organisationnel
 * [Juan Antonio Hernández Bonilla, Lead Enterprise Architect @ Amt für Informatik Kanton Zürich](https://www.linkedin.com/in/juan-antonio-hern%C3%A1ndez-bonilla-247b306a/)
 * [Lars Händler, Enterprise Architect @ Staatskanzlei Kanton Zürich](https://www.linkedin.com/in/lars-haendler/)
 ### Intégrer la gestion des capabilités dans la vision architecture 2050
 L’orchestration de la transformation numérique suppose d’interconnecter les modèles de gestion stratégique, architectural et opérationnel. Les capabili-tés, cœur du métier, représentent un axe central dans la démarche. Le disque Vision 2050 permet de superposer les modèles de gestion. 
 * [Louis Belle, Chef de service architecture business chez Office fédéral de la statistique OFS](https://www.linkedin.com/in/louis-belle-5b52157/)
 ### Architectures de référence ANS  
-Le groupe d'approfondissement Architectures de référence DVS présente l'état actuel des travaux.
+Le groupe d'approfondissement Architectures de référence DVS présente l'état actuel des travaux
 * Groupe spécialisé ANS Architectures de référence
 ## Exposés Souveraineté 11:00 - 12:30 Uhr
 ### Maîtriser l’automatisation – pourquoi l’architecture est le levier de la transformation numérique
-Comment les architectures modernes, le Low-Code et le DevOps permettent aux administrations d'automatiser les processus, de réduire les dépendances et d'atteindre une véritable souveraineté numérique.
+Comment les architectures modernes, le Low-Code et le DevOps permettent aux administrations d'automatiser les processus, de réduire les dépendances et d'atteindre une véritable souveraineté numérique
 * [Syrian Hadad, CTO Adesso avec 8 ans d'expérience au canton d'Argovie en tant que CTO et Head of Technology & Engineering](https://www.linkedin.com/in/syrian-hadad-4b8581a1/)
 ### Les logiciels open source en tant que pilier de la souveraineté numérique
 Quelle contribution les logiciels open source peuvent-ils apporter au défi de la souveraineté numérique ? Que signifie réellement ce terme pour l'administration fédérale ? Qu'a-t-il été entrepris en 2025 dans le cadre du thème prioritaire Open Source du Conseil fédéral au sein de l'administration fédérale, et comment les outils OSS ont-ils évolué ?
 * [Bruno Schöb, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/bruno-sch%C3%B6b-43575335/)
 ### Souveraineté numérique – analyse factuelle des alternatives à Microsoft 365
-Aperçu factuel des alternatives à M365 : aspects financiers, techniques, réglementaires et organisationnels dans le contexte de la souveraineté numérique – testés en pratique et centrés sur l'humain. 
+Aperçu factuel des alternatives à M365 : aspects financiers, techniques, réglementaires et organisationnels dans le contexte de la souveraineté numérique – testés en pratique et centrés sur l'humain
 * [MLaw, Severin Kefer, Eraneos Switzerland AG](https://www.linkedin.com/in/severin-kefer/)
 ## Débat après-midi 14:00 - 15:00
 ### Débat 3 après-midi Souveraineté informatique (niveau : canton, commune ou ville)
@@ -88,7 +90,7 @@ Comment l'architecture peut-elle contribuer à la souveraineté ?
 * [Fabian Ricklin, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Atelier après-midi 14:00 - 15:30
 ### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
-Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet.
+Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet
 * [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
 * [Biljana Mladenovic, Business Developer Mobilité multimodale, Office fédéral des transports OFT](https://www.linkedin.com/in/mladenovicb/)
@@ -98,11 +100,11 @@ Le point de contact Écosystème de données Suisse a développé l'architecture
 Comment les architectures de référence DVS facilitent-elles la conception et la réalisation d'applications métier ? 
 * Groupe spécialisé ANS Architectures de référence
 ### Du formulaire à la gestion des démarches : architecture du guichet unique numérique du canton de Thurgovie
-Comment transformer les formulaires en ligne cantonaux et communaux en un guichet unique commun pour les prestations ? La présentation montre comment nous pensons les processus de bout en bout avec une gestion des dossiers, clarifions les responsabilités entre le canton et les communes et établissons une gouvernance pour une numérisation durable.
+Comment transformer les formulaires en ligne cantonaux et communaux en un guichet unique commun pour les prestations ? La présentation montre comment nous pensons les processus de bout en bout avec une gestion des dossiers, clarifions les responsabilités entre le canton et les communes et établissons une gouvernance pour une numérisation durable
 * [Charles Chojnowski, Amt für Informatik, canton de Thurgovie](https://www.linkedin.com/in/dontbelate/)
 * [Nicole Sigrist, Kompetenzzentrum Digitale Verwaltung canton de Thurgovie](https://www.linkedin.com/in/nicole-sigrist-335733152/)
 ### Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes
-Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungskreis des angefragten Betreibungsamts und gibt somit ein unvollständiges Bild der Betreibungsgeschichte einer Zielperson ab. Mit dem neuen BRA CH Dienst werden die Betreibungsdaten einer Person aus genau den Betreibungsämtern zusammengestellt, die für eine Auskunft relevant sind (aktuell gibt es 347 Betreibungsämter). Damit wird eine umfassende und lückenlose Betreibungsauskunft ermöglicht. 
+Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungskreis des angefragten Betreibungsamts und gibt somit ein unvollständiges Bild der Betreibungsgeschichte einer Zielperson ab. Mit dem neuen BRA CH Dienst werden die Betreibungsdaten einer Person aus genau den Betreibungsämtern zusammengestellt, die für eine Auskunft relevant sind (aktuell gibt es 347 Betreibungsämter). Damit wird eine umfassende und lückenlose Betreibungsauskunft ermöglicht 
 * [Marc Zweiacker, Bridgehouse Sàrl](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
 ## Exposés portails 14:00 - 15:30 Uhr
 ### Vision cible des données de registre des personnes physiques 	
@@ -112,11 +114,11 @@ Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungs
 ### Interopérabilité des portails grâce aux architectures de référence
 * Groupe spécialisé du groupe de travail de l’ANS Architecture Interopérabilité des portails
 ### Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables
-Conformément à la loi sur le délestage des entreprises (LDE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels.
+Conformément à la loi sur le délestage des entreprises (LDE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels
 * [Alexander Kämpfer, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
 ## Keynote 16:00 – 16:45 Uhr 
 ### FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne
-Avec la [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/), le Conseil de planification informatique a créé une organisation agile afin de coordonner et de faire avancer de manière ciblée la numérisation de l'administration publique. En effet, la Confédération et les Länder sont unanimes : l'administration allemande doit devenir un leader dans le domaine de la numérisation.
+Avec la [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/), le Conseil de planification informatique a créé une organisation agile afin de coordonner et de faire avancer de manière ciblée la numérisation de l'administration publique. En effet, la Confédération et les Länder sont unanimes : l'administration allemande doit devenir un leader dans le domaine de la numérisation
 * [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
 ## Clôture 16:45 - 16:55 Uhr
 * Groupe de travail de l’ANS Architecture
