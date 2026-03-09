@@ -1,5 +1,5 @@
-- [Programm Architektursymposium Zürich](#programm-architektursymposium-zürich)
-- [Programme Symposium sur l'Architecture, Zurich](#programme-symposium-sur-larchitecture-zurich)
+- [Programm Architektursymposium Zürich 2. Juni 2026](#programm-architektursymposium-zürich-2-juni-2026)
+- [Programme Symposium sur l'Architecture, Zurich le 2 Juni 2026](#programme-symposium-sur-larchitecture-zurich-le-2-juni-2026)
 - [Anmeldung](#anmeldung)
 - [Inscription](#inscription)
 
