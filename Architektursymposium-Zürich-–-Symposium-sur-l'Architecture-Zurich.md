@@ -46,7 +46,7 @@
 |               |                           |  |                |  |                    |  |                  |
 | 09:30 – 09:50 | [Mots de bienvenue](symposium-sur-l'architecture-2026-zurich#mots-de-bienvenue-0930--0950-heures)         |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 09:50 – 10:30 | [Round Table](symposium-sur-l'architecture-2026-zurich#round-table-0950-1030-heures-de-la-coordination-%C3%A0-la-co-cr%C3%A9ation--repenser-larchitecture-dentreprise-publique)               |  |                |  |                    |  |                  |
+| 09:50 – 10:30 | [Round Table](symposium-sur-l'architecture-2026-zurich#round-table-0950--1030-heures-de-la-coordination-à-la-co-création)               |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
 | 10:30 – 11:00 | Pause                     |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
@@ -60,7 +60,7 @@
 |               |                           |  |                |  |                    |  |                  |
 | 13:00 – 14:00 | Mittagspause & Networking |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 14:00 – 14:30 | [Applications métier 1](symposium-sur-l'architecture-2026-zurich#applications-m%C3%A9tier-align%C3%A9es-sur-des-architectures-de-r%C3%A9f%C3%A9rence)     |  | [Portails 1](symposium-sur-l'architecture-2026-zurich#vision-cible-des-donn%C3%A9es-de-registre-des-personnes-physiques)     |  | [Atelier 3 après-midi](symposium-sur-l'architecture-2026-zurich#atelier-3-apr%C3%A8s-midi-architecture-de-r%C3%A9f%C3%A9rence-des-espaces-de-donn%C3%A9es--transfert-vers-la-pratique) |  | [Débat 3 après-midi](symposium-sur-l'architecture-2026-zurich#d%C3%A9bat-3-apr%C3%A8s-midi-souverainet%C3%A9-informatique-niveau--canton-commune-ou-ville) |
+| 14:00 – 14:30 | [Applications métier 1](symposium-sur-l'architecture-2026-zurich#applications-m%C3%A9tier-align%C3%A9es-sur-des-architectures-de-r%C3%A9f%C3%A9rence)     |  | [Portails 1](symposium-sur-l'architecture-2026-zurich#vision-cible-des-donn%C3%A9es-de-registre-des-personnes-physiques)     |  | [Atelier 3 après-midi](symposium-sur-l'architecture-2026-zurich#atelier-3-apr%C3%A8s-midi-architecture-de-r%C3%A9f%C3%A9rence-des-espaces-de-donn%C3%A9es--transfert-vers-la-pratique) |  | [Débat 3 après-midi](symposium-sur-l'architecture-2026-zurich#débat-3-après-midi-souveraineté-informatique-aux-niveaux-des-cantons-des-communes-et-des-villes) |
 |               |                           |  |                |  |                    |  |                  |
 | 14:30 – 15:00 | [Applications métier 2](symposium-sur-l'architecture-2026-zurich#du-formulaire-%C3%A0-la-gestion-des-d%C3%A9marches--architecture-du-guichet-unique-num%C3%A9rique-du-canton-de-thurgovie)     |  | [Portails 2](symposium-sur-l'architecture-2026-zurich#interop%C3%A9rabilit%C3%A9-des-portails-gr%C3%A2ce-aux-architectures-de-r%C3%A9f%C3%A9rence)     |  | Atelier 3 après-midi |  | Débat 3 après-midi |
 |               |                           |  |                |  |                    |  |                  |
