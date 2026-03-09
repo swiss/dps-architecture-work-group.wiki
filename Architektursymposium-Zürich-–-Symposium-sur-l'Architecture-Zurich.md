@@ -3,7 +3,7 @@
 - [Anmeldung](#anmeldung)
 - [Inscription](#inscription)
 
-# Programm Architektursymposium Zürich
+# Programm Architektursymposium Zürich 2. Juni 2026
 | Uhrzeit       | XL Space                  |  | Space          |  | Space                |  | Space               |
 |---------------|---------------------------|--|----------------|--|----------------------|--|---------------------|
 |               |                           |  |                |  |                      |  |                     |
@@ -38,7 +38,7 @@
 | 16:45 – 17:00 | [Abschluss](Symposium26-Z%C3%BCrich-deutsch#abschluss-1645---1655-uhr)                 |  |                |  |                      |  |                     |
 |               |                           |  |                |  |                      |  |                     |
 | 17:00 – 18:00 | Apéro & Networking        |
-# Programme Symposium sur l'Architecture, Zurich
+# Programme Symposium sur l'Architecture, Zurich le 2 Juni 2026
 | Heures        | XL Space                  |  | Space          |  | Space              |  | Space            |
 |---------------|---------------------------|--|----------------|--|--------------------|--|------------------|
 |               |                           |  |                |  |                    |  |                  |
