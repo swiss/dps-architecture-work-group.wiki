@@ -70,7 +70,7 @@
 |               |                           |  |                |  |                    |  |                  |
 | 16:00 – 16:45 | [Keynote](symposium-sur-l'architecture-2026-zurich#fitko--la-valeur-ajout%C3%A9e-denterprise-architecture-et-gen%C3%A8se-de-larchitecture-it-en-allemagne)                   |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
-| 16:45 – 17:00 | [Clôture](symposium-sur-l'architecture-2026-zurich#cl%C3%B4ture-1645---1655-uhr)                   |  |                |  |                    |  |                  |
+| 16:45 – 17:00 | [Clôture](symposium-sur-l'architecture-2026-zurich#clôture-1645--1655-uhr)                   |  |                |  |                    |  |                  |
 |               |                           |  |                |  |                    |  |                  |
 | 17:00 – 18:00 | Apéro & Networking        |
 

@@ -44,7 +44,7 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 * [Karen Dijkstra, Enterprise Architect ChF-TNI](https://www.linkedin.com/in/karen-dijkstra/)
 * [Martine Margairaz, Cheffe du service informatique de l’entité neuchâteloise (SIEN), Canton de Neuchâtel](https://www.linkedin.com/in/martine-margairaz-89844a/)
 * [Pascal Hallard, Architecte d'Entreprise, Canton de Vaud](https://www.linkedin.com/in/pascalhallard/)
-* [Stéphane Schwab, Head of eGovernment Secretary at Etat de Fribourg,Canton de Fribourg](https://www.linkedin.com/in/schwabs/)
+* [Stéphane Schwab, Head of eGovernment Secretary at Etat de Fribourg, Canton de Fribourg](https://www.linkedin.com/in/schwabs/)
 * [Olivier Baujard, Responsable du Service de Gouvernance chez Office Cantonal des Systèmes d’Information et du Numérique, Canton de Genève](https://www.linkedin.com/in/olivier-baujard-1673a57/)
 
 ## Débats matinée 11.00 – 13.00 heures 
@@ -106,7 +106,7 @@ Comment transformer les formulaires en ligne cantonaux et communaux en un guiche
 * [Charles Chojnowski, Amt für Informatik, canton de Thurgovie](https://www.linkedin.com/in/dontbelate/)
 * [Nicole Sigrist, Kompetenzzentrum Digitale Verwaltung canton de Thurgovie](https://www.linkedin.com/in/nicole-sigrist-335733152/)
 ### Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes
-L'extrait du registre des poursuites actuel se limite géographiquement au cercle de poursuite de l'office des poursuites sollicité et donne ainsi une image incomplète de l'historique des poursuites d'une personne concernée. Avec le nouveau service BRA CH, les données de poursuites d'une personne sont rassemblées auprès des offices des poursuites exactement pertinents pour un renseignement (il existe actuellement 347 offices des poursuites en Suisse). Cela permet d'obtenir un extrait du registre des poursuites complet et exhaustif.
+L'extrait du registre des poursuites actuel se limite géographiquement au cercle de poursuite de l'office des poursuites sollicité et donne ainsi une image incomplète de l'historique des poursuites d'une personne concernée. Avec le nouveau service BRA-CH, les données de poursuites d'une personne sont rassemblées auprès des offices des poursuites exactement pertinents pour un renseignement (il existe actuellement 347 offices des poursuites en Suisse). Cela permet d'obtenir un extrait du registre des poursuites complet et exhaustif.
 * [Marc Zweiacker, Bridgehouse Sàrl](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
 ## Exposés portails 14:00 – 15:30 Uhr
 ### Vision cible des données de registre des personnes physiques 	
