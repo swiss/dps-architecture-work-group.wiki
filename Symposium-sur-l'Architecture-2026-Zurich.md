@@ -6,14 +6,14 @@
   - [Débats matinée 11.00 – 13.00 heures](#débats-matinée-1100--1300-heures)
     - [Débat 1 « Organizational ID »](#débat-1--organizational-id-)
     - [Débat 2 Architecture centralisée ou décentralisée](#débat-2-architecture-centralisée-ou-décentralisée)
-  - [Ateliers matinée 11:00 - 13:00](#ateliers-matinée-1100---1300)
+  - [Ateliers matinée 11:00 - 13:00 heures](#ateliers-matinée-1100---1300-heures)
     - [Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M](#atelier-1-20-ans-de-swissdec--les-clés-du-succès-de-notre-écosystème-un-modèle-pour-les-écosystèmes-numériques-en-communication-m2m)
     - [Atelier 2 Interopérabilité grâce aux Data Fabrics](#atelier-2-interopérabilité-grâce-aux-data-fabrics)
-  - [Exposés Gestion d'Architecture 11:00 - 12:30 Uhr](#exposés-gestion-darchitecture-1100---1230-uhr)
+  - [Exposés Gestion d'Architecture 11:00 - 12:30 heures](#exposés-gestion-darchitecture-1100---1230-heures)
     - [Gestion d'Architecture ZH](#gestion-darchitecture-zh)
     - [Intégrer la gestion des capabilités dans la vision architecture 2050](#intégrer-la-gestion-des-capabilités-dans-la-vision-architecture-2050)
     - [Architectures de référence ANS](#architectures-de-référence-ans)
-  - [Exposés Souveraineté 11:00 – 12:30 Uhr](#exposés-souveraineté-1100--1230-uhr)
+  - [Exposés Souveraineté 11:00 – 12:30 heures](#exposés-souveraineté-1100--1230-heures)
     - [Maîtriser l’automatisation – pourquoi l’architecture est le levier de la transformation numérique](#maîtriser-lautomatisation--pourquoi-larchitecture-est-le-levier-de-la-transformation-numérique)
     - [Les logiciels open source en tant que pilier de la souveraineté numérique](#les-logiciels-open-source-en-tant-que-pilier-de-la-souveraineté-numérique)
     - [Souveraineté numérique – analyse factuelle des alternatives à Microsoft 365](#souveraineté-numérique--analyse-factuelle-des-alternatives-à-microsoft-365)
@@ -21,17 +21,17 @@
     - [Débat 3 après-midi Souveraineté informatique aux niveaux des cantons, des communes et des villes](#débat-3-après-midi-souveraineté-informatique-aux-niveaux-des-cantons-des-communes-et-des-villes)
   - [Atelier après-midi 14:00 – 15:30](#atelier-après-midi-1400--1530)
     - [Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique](#atelier-3-après-midi-architecture-de-référence-des-espaces-de-données--transfert-vers-la-pratique)
-  - [Exposés Applications métier 14:00 – 15:30 Uhr](#exposés-applications-métier-1400--1530-uhr)
+  - [Exposés Applications métier 14:00 – 15:30 heures](#exposés-applications-métier-1400--1530-heures)
     - [Applications métier alignées sur des architectures de référence](#applications-métier-alignées-sur-des-architectures-de-référence)
     - [Du formulaire à la gestion des démarches : architecture du guichet unique numérique du canton de Thurgovie](#du-formulaire-à-la-gestion-des-démarches--architecture-du-guichet-unique-numérique-du-canton-de-thurgovie)
     - [Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes](#architecture-des-systèmes-dinformation-pour-un-extrait-des-poursuites-harmonisé-au-niveau-suisse-fondé-sur-des-données-décentralisées-des-cantons-et-des-communes)
-  - [Exposés portails 14:00 – 15:30 Uhr](#exposés-portails-1400--1530-uhr)
+  - [Exposés portails 14:00 – 15:30 heures](#exposés-portails-1400--1530-heures)
     - [Vision cible des données de registre des personnes physiques ](#vision-cible-des-données-de-registre-des-personnes-physiques)
     - [Interopérabilité des portails grâce aux architectures de référence](#interopérabilité-des-portails-grâce-aux-architectures-de-référence)
     - [Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables](#expérience-one-stop-et-once-only-grâce-à-des-portails-administratifs-interopérables)
-  - [Keynote 16:00 – 16:45 Uhr](#keynote-1600--1645-uhr)
+  - [Keynote 16:00 – 16:45 heures](#keynote-1600--1645-heures)
     - [FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne](#fitko--la-valeur-ajoutée-denterprise-architecture-et-genèse-de-larchitecture-it-en-allemagne)
-  - [Clôture 16:45 – 16:55 Uhr](#clôture-1645--1655-uhr)
+  - [Clôture 16:45 – 16:55 heures](#clôture-1645--1655-heures)
 
 # Exposés
 ## Mots de bienvenue 09.30 – 09.50 heures
@@ -54,7 +54,7 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 ### Débat 2 Architecture centralisée ou décentralisée
 Quelle architecture permet de mieux répondre aux trois niveaux étatiques et aux exigences de numérisation telles que Once-Only et OneStop ?
 * Groupe spécialisé ANS Architectures de référence
-## Ateliers matinée 11:00 - 13:00
+## Ateliers matinée 11:00 - 13:00 heures
 ### Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M
 Swissdec orchestre un écosystème de 130 000 entreprises qui transmettent chaque année 42 millions d'enregistrements aux autorités et aux assurances via une communication M2M. Quels sont les facteurs de succès qui permettent cela ? Comment la communication par portail et la communication M2M se complètent-elles, et comment Swissdec met-il l'interoperabilité en pratique ? 
 * [Thomas Bächler, Directeur Swissdec](https://www.linkedin.com/in/thomas-b%C3%A4chler-18bb8b135/)
@@ -63,7 +63,7 @@ Swissdec orchestre un écosystème de 130 000 entreprises qui transmettent chaqu
 Comment les Data Fabrics peuvent accroître l'interopérabilité dans les architectures orientées services et ainsi contribuer à une administration numérique interconnectée. Les participant·es élaborent ensemble, sur la base d'un scénario exemple, un canvas qui permet de déterminer quelles conditions doivent être réunies et quelles opportunités/risques les Data Fabrics apportent pour l'approche GaaP (Government as a Platform) dans une architecture intégrale de l'Administration numérique suisse.
 * [Florian Wahl, CTO Adminity](https://www.linkedin.com/company/adminity-ch)
 * [Leonardo Moretti, CEO Adminity](https://www.linkedin.com/company/adminity-ch)
-## Exposés Gestion d'Architecture 11:00 - 12:30 Uhr
+## Exposés Gestion d'Architecture 11:00 - 12:30 heures
 ### Gestion d'Architecture ZH
 De la théorie à la mise en œuvre : comment l’architecture d’entreprise du Canton de Zurich construit l’avenir.
 
@@ -76,7 +76,7 @@ L’orchestration de la transformation numérique suppose d’interconnecter les
 ### Architectures de référence ANS  
 Le groupe spécialisé ANS Architectures de référence présente l'état actuel des travaux.
 * Groupe spécialisé ANS Architectures de référence
-## Exposés Souveraineté 11:00 – 12:30 Uhr
+## Exposés Souveraineté 11:00 – 12:30 heures
 ### Maîtriser l’automatisation – pourquoi l’architecture est le levier de la transformation numérique
 Comment les architectures modernes, le Low-Code et le DevOps permettent aux administrations d'automatiser les processus, de réduire les dépendances et d'atteindre une véritable souveraineté numérique.
 * [Syrian Hadad, CTO Adesso avec 8 ans d'expérience au canton d'Argovie en tant que CTO et Head of Technology & Engineering](https://www.linkedin.com/in/syrian-hadad-4b8581a1/)
@@ -97,7 +97,7 @@ Le point de contact Écosystème de données Suisse a développé l'architecture
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
 * [Biljana Mladenovic, Business Developer Mobilité multimodale, Office fédéral des transports OFT](https://www.linkedin.com/in/mladenovicb/)
 * [Rich Lutz, Office fédéral des transports OFT](https://www.linkedin.com/in/richardanielutz/)
-## Exposés Applications métier 14:00 – 15:30 Uhr
+## Exposés Applications métier 14:00 – 15:30 heures
 ### Applications métier alignées sur des architectures de référence
 Comment les architectures de référence ANS facilitent-elles la conception et la réalisation d'applications métier ? 
 * Groupe spécialisé ANS Architectures de référence
@@ -108,7 +108,7 @@ Comment transformer les formulaires en ligne cantonaux et communaux en un guiche
 ### Architecture des systèmes d’information pour un extrait des poursuites harmonisé au niveau suisse, fondé sur des données décentralisées des cantons et des communes
 L'extrait du registre des poursuites actuel se limite géographiquement au cercle de poursuite de l'office des poursuites sollicité et donne ainsi une image incomplète de l'historique des poursuites d'une personne concernée. Avec le nouveau service BRA-CH, les données de poursuites d'une personne sont rassemblées auprès des offices des poursuites exactement pertinents pour un renseignement (il existe actuellement 347 offices des poursuites en Suisse). Cela permet d'obtenir un extrait du registre des poursuites complet et exhaustif.
 * [Marc Zweiacker, Bridgehouse Sàrl](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
-## Exposés portails 14:00 – 15:30 Uhr
+## Exposés portails 14:00 – 15:30 heures
 ### Vision cible des données de registre des personnes physiques 	
 * [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 * [Patrick Mäschli CTO Ville de Bienne](https://www.linkedin.com/in/pmaeschli/)
@@ -118,9 +118,9 @@ L'extrait du registre des poursuites actuel se limite géographiquement au cercl
 ### Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables
 Conformément à la Loi fédérale sur l’allégement des coûts de la réglementation pour les entreprises (LACRE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels.
 * [Alexander Kämpfer, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
-## Keynote 16:00 – 16:45 Uhr 
+## Keynote 16:00 – 16:45 heures 
 ### FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne
 Avec la [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/), le Conseil de planification informatique a créé une organisation agile afin de coordonner et de faire avancer de manière ciblée la numérisation de l'administration publique. En effet, le Bund et les Länder sont d'accord sur : l'administration allemande doit devenir un leader dans le domaine de la numérisation.
 * [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
-## Clôture 16:45 – 16:55 Uhr
+## Clôture 16:45 – 16:55 heures
 * Groupe de travail de l’ANS Architecture
