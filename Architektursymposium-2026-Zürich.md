@@ -41,7 +41,7 @@
 Die Unternehmensarchitektur öffentlicher Organisationen neu denken.
 
 Dieser Round Table bringt Vertreterinnen und Vertreter des Bundes und der Kantone zusammen, um die Bedingungen zu erkunden, die eine Ko-Kreation öffentlicher Architekturen begünstigen. Es geht darum, die Kulturen und Methoden auszutauschen, die den Entwurf gemeinsamer Lösungen beeinflussen. Das Ziel: gemeinsam konkrete Ansätze und gemeinsame Handlungsfelder für eine wirklich kollaborative öffentliche Architektur zu identifizieren.
-* [Karen Dijkstra, Enterprise Architect BK-DTI](https://www.linkedin.com/in/karen-dijkstra/)
+* [Alexander Barclay, Leiter für Transformation und Interoperabilität sowie stellvertretender Delegierter bei Bundeskanzlei Digitale Transformation und IKT-Lenkung (BK-DTI)](https://www.linkedin.com/in/barclayalexander/)
 * [Martine Margairaz, Cheffe du service informatique de l’entité neuchâteloise (SIEN), Kanton Neuenburg](https://www.linkedin.com/in/martine-margairaz-89844a/)
 * [Pascal Hallard, Architecte d'Entreprise, Kanton Waadt](https://www.linkedin.com/in/pascalhallard/)
 * [Stéphane Schwab, Head of eGovernment Secretary at Etat de Fribourg, Kanton Freiburg](https://www.linkedin.com/in/schwabs/)

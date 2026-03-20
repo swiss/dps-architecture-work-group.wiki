@@ -41,7 +41,7 @@
 Repenser l’architecture d’entreprise publique.
 
 Cette table ronde réunira des représentant·es de la Confédération et des cantons pour explorer les conditions favorisant une co-création des architectures publiques. Il s’agira d’échanger sur les cultures et les méthodes qui influencent la conception de solutions partagées. L’objectif : identifier ensemble des pistes concrètes et des chantiers communs pour une architecture publique réellement collaborative.
-* [Karen Dijkstra, Enterprise Architect ChF-TNI](https://www.linkedin.com/in/karen-dijkstra/)
+* [Alexander Barclay, Responsable pour la transformation et interopérabilité et délégué adjoint chez Chancellerie fédérale Secteur Transformation numérique et gouvernance de l'informatique (ChF-TNI)](https://www.linkedin.com/in/barclayalexander/)
 * [Martine Margairaz, Cheffe du service informatique de l’entité neuchâteloise (SIEN), Canton de Neuchâtel](https://www.linkedin.com/in/martine-margairaz-89844a/)
 * [Pascal Hallard, Architecte d'Entreprise, Canton de Vaud](https://www.linkedin.com/in/pascalhallard/)
 * [Stéphane Schwab, Head of eGovernment Secretary at Etat de Fribourg, Canton de Fribourg](https://www.linkedin.com/in/schwabs/)
