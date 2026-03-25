@@ -2,7 +2,8 @@
 - [Programme Symposium sur l'Architecture, Zurich le 2 Juni 2026](#programme-symposium-sur-larchitecture-zurich-le-2-juni-2026)
 - [Anmeldung](#anmeldung)
 - [Inscription](#inscription)
-
+<link rel="prefetch" href="https://github.com/swiss/dps-architecture-work-group/wiki/Architektursymposium-2026-Z%C3%BCrich">
+<link rel="prefetch" href="https://github.com/swiss/dps-architecture-work-group/wiki/Symposium-sur-l'Architecture-2026-Zurich">
 # Programm Architektursymposium Zürich 2. Juni 2026
 | Uhrzeit       | XL Space                  |  | Space          |  | Space                |  | Space               |
 |---------------|---------------------------|--|----------------|--|----------------------|--|---------------------|
