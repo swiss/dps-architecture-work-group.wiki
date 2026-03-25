@@ -89,7 +89,7 @@ Aperçu factuel des alternatives à M365 : aspects financiers, techniques, régl
 ## Débat après-midi 14:00 – 15:00
 ### Débat 3 après-midi Souveraineté informatique aux niveaux des cantons, des communes et des villes
 Comment l'architecture peut-elle contribuer à la souveraineté ?
-* [Fabian Ricklin, Fachgruppe Sourcing & Coud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
+* [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Atelier après-midi 14:00 – 15:30
 ### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
 Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet.

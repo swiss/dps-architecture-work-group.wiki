@@ -88,7 +88,7 @@ Faktenbasierter Überblick zu Alternativen zu M365: finanzielle, technische, reg
 ## Debatten Nachmittag 14:00 - 15:00
 ### Debatte 3 Souveränität der Informatik (Ebene: Kanton, Gemeinde oder Stadt)
 Wie kann die Architektur zur Souveränität beitragen?
-* [Fabian Ricklin, Fachgruppe Sourcing & Coud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
+* [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Workshops Nachmittag 14:00 - 15:30
 ### Workshop 3 Datenräume Referenzarchitektur – Praxistransfer
 Die Anlaufstelle Datenökosystem Schweiz hat die Referenzarchitektur für Datenräume in der Schweiz entwickelt. Im Workshop diskutieren wir die Referenzarchitektur und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
