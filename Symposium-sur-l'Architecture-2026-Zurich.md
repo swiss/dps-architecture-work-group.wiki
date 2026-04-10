@@ -99,8 +99,8 @@ Le point de contact Écosystème de données Suisse a développé l'architecture
 * [Rich Lutz, Office fédéral des transports OFT](https://www.linkedin.com/in/richardanielutz/)
 ## Exposés Applications métier 14:00 – 15:30 heures
 ### Applications métier alignées sur des architectures de référence
-Comment les architectures de référence ANS facilitent-elles la conception et la réalisation d'applications métier ? 
-* Groupe spécialisé ANS Architectures de référence
+Comment les architectures de référence facilitent-elles la conception et la réalisation d'applications métier ? Aperçu des applications Schengen.
+* [Peter Andres, Chief Technical Officer CTO ISC-EJPD](https://www.linkedin.com/in/peter-andres-b6626b134/)
 ### Du formulaire à la gestion des démarches : architecture du guichet unique numérique du canton de Thurgovie
 Comment transformer les formulaires en ligne cantonaux et communaux en un guichet unique commun pour les prestations ? La présentation montre comment nous développons les processus de bout en bout avec une gestion des dossiers, clarifions les responsabilités entre le canton et les communes et établissons une gouvernance pour une numérisation durable.
 * [Charles Chojnowski, Amt für Informatik, canton de Thurgovie](https://www.linkedin.com/in/dontbelate/)

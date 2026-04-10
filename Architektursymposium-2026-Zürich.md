@@ -98,8 +98,8 @@ Die Anlaufstelle Datenökosystem Schweiz hat die Referenzarchitektur für Datenr
 * [Rich Lutz, Bundesamt für Verkehr BAV](https://www.linkedin.com/in/richardanielutz/)
 ## Vorträge Fachanwendungen 14:00 - 15:30 Uhr
 ### Fachanwendungen auf Basis von Referenzarchitekturen
-Wie erleichtern die DVS-Referenzarchitekturen die Konzeption und den Bau von Fachanwendungen? 
-* Vertiefungsgruppe DVS-Referenzarchitekturen
+Wie erleichtern die Referenzarchitekturen die Konzeption und den Bau von Fachanwendungen? Einblick in die Schengen-Anwendungen. 
+* [Peter Andres, Chief Technical Officer CTO ISC-EJPD](https://www.linkedin.com/in/peter-andres-b6626b134/)
 ### Vom Formular zur Vorgangsverwaltung: Architektur für den digitalen One‑Stop‑Shop im Kanton Thurgau
 Wie wird aus kantonalen und kommunalen Online-Formularen ein gemeinsamer One‑Stop‑Shop für Dienstleistungen? Der Vortrag zeigt, wie wir mit einer Vorgangsverwaltung Prozesse Ende‑zu‑Ende denken, Zuständigkeiten zwischen Kanton und Gemeinden klären und Governance für eine nachhaltige Digitalisierung etablieren.
 * [Charles Chojnowski, Amt für Informatik, Kanton Thurgau](https://www.linkedin.com/in/dontbelate/)
