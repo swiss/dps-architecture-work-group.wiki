@@ -85,7 +85,7 @@ Quelle contribution les logiciels open source peuvent-ils apporter au défi de l
 * [Bruno Schöb, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/bruno-sch%C3%B6b-43575335/)
 ### Souveraineté numérique – analyse factuelle des alternatives à Microsoft 365
 Aperçu factuel des alternatives à M365 : aspects financiers, techniques, réglementaires et organisationnels dans le contexte de la souveraineté numérique – testés en pratique et centrés sur l'humain.
-* [MLaw, Severin Kefer, Eraneos Switzerland AG](https://www.linkedin.com/in/severin-kefer/)
+* [René Fitterer, Eraneos Switzerland AG](https://www.linkedin.com/in/renefitterer/)
 ## Débat après-midi 14:00 – 15:00
 ### Débat 3 après-midi Souveraineté informatique aux niveaux des cantons, des communes et des villes
 Comment l'architecture peut-elle contribuer à la souveraineté ?

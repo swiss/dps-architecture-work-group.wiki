@@ -84,7 +84,7 @@ Was kann Open Source Software zur Herausforderung der digitalen Souveränität b
 * [Bruno Schöb, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/bruno-sch%C3%B6b-43575335/)
 ### Digitale Souveränität – Faktenbasierte Analyse zu Alternativen von M365
 Faktenbasierter Überblick zu Alternativen zu M365: finanzielle, technische, regulatorische und organisatorische Aspekte im Kontext digitaler Souveränität – praxisnah getestet und menschenzentriert.
-* [MLaw, Severin Kefer, Eraneos Switzerland AG](https://www.linkedin.com/in/severin-kefer/)
+* [René Fitterer, Eraneos Switzerland AG](https://www.linkedin.com/in/renefitterer/)
 ## Debatten Nachmittag 14:00 - 15:00
 ### Debatte 3 Souveränität der Informatik (Ebene: Kanton, Gemeinde oder Stadt)
 Wie kann die Architektur zur Souveränität beitragen?
