@@ -75,7 +75,8 @@ L’orchestration de la transformation numérique suppose d’interconnecter les
 * [Louis Belle, Chef de service architecture business chez Office fédéral de la statistique OFS](https://www.linkedin.com/in/louis-belle-5b52157/)
 ### Architectures de référence ANS  
 Le groupe spécialisé ANS Architectures de référence présente l'état actuel des travaux.
-* Groupe spécialisé ANS Architectures de référence
+* [Andreas Spichiger, Responsable pour l'architécture et l'interopérabilité ChF-TNI](https://www.linkedin.com/in/andreasspichiger/)
+* [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 ## Exposés Souveraineté 11:00 – 12:30 heures
 ### Maîtriser l’automatisation – pourquoi l’architecture est le levier de la transformation numérique
 Comment les architectures modernes, le Low-Code et le DevOps permettent aux administrations d'automatiser les processus, de réduire les dépendances et d'atteindre une véritable souveraineté numérique.

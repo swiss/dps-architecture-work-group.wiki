@@ -74,7 +74,8 @@ Die Orchestrierung der digitalen Transformation setzt voraus, dass die strategis
 * [Louis Belle, Leiter Fachstelle Geschäftsarchitektur, Bundesamt für Statistik BFS](https://www.linkedin.com/in/louis-belle-5b52157/)
 ### Referenzarchitekturen DVS 
 Die Vertiefungsgruppe DVS-Referenzarchitekturen stellt den aktuellen Stand vor.
-* Vertiefungsgruppe DVS-Referenzarchitekturen
+* [Andreas Spichiger, Leiter Architektur und Interoperabilität BK-DTI](https://www.linkedin.com/in/andreasspichiger/)
+* [Daniel Keller, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 ## Vorträge Souveränität 11:00 - 12:30 Uhr
 ### Souverän durch Automation – warum Architektur der Schlüssel zur digitalen Transformation ist
 Wie moderne Architekturen, Low-Code und DevOps Verwaltungen befähigen, Prozesse zu automatisieren, Abhängigkeiten zu reduzieren und echte digitale Souveränität zu erreichen. 
