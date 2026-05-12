@@ -5,7 +5,7 @@
   - [Round Table 09.50 – 10.30 heures De la coordination à la co-création :](#round-table-0950--1030-heures-de-la-coordination-à-la-co-création)
   - [Débats matinée 11.00 – 13.00 heures](#débats-matinée-1100--1300-heures)
     - [Débat 1 « Organizational ID »](#débat-1--organizational-id-)
-    - [Débat 2 Architecture centralisée ou décentralisée](#débat-2-architecture-centralisée-ou-décentralisée)
+    - [Débat 2 Association eCH - Un groupe de Techies qui se fait plaisir ou un centre de compétence nécessaire pour la cyberadministration ?](#débat-2-association-ech---un-groupe-de-techies-qui-se-fait-plaisir-ou-un-centre-de-compétence-nécessaire-pour-la-cyberadministration-)
   - [Ateliers matinée 11:00 - 13:00 heures](#ateliers-matinée-1100---1300-heures)
     - [Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M](#atelier-1-20-ans-de-swissdec--les-clés-du-succès-de-notre-écosystème-un-modèle-pour-les-écosystèmes-numériques-en-communication-m2m)
     - [Atelier 2 Interopérabilité grâce aux Data Fabrics](#atelier-2-interopérabilité-grâce-aux-data-fabrics)
@@ -33,6 +33,7 @@
     - [FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne](#fitko--la-valeur-ajoutée-denterprise-architecture-et-genèse-de-larchitecture-it-en-allemagne)
   - [Clôture 16:45 – 16:55 heures](#clôture-1645--1655-heures)
 
+
 # Exposés
 ## Mots de bienvenue 09.30 – 09.50 heures
 * [Peppino Giarritta, Chargé de mission de la Confédération et des cantons auprès de l'Administration numérique suisse (ANS)](https://www.linkedin.com/in/peppino-giarritta-19162588/)
@@ -51,9 +52,9 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 ### Débat 1 « Organizational ID » 
 « Organizational ID » – enrichissement des services de base par des informations sémantiques sur les délégations de pouvoirs et fourniture de preuves vérifiables et réutilisables.
 * [Christian Heimann, Fachspezialist E-ID, Office fédéral de la Police fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
-### Débat 2 Architecture centralisée ou décentralisée
-Quelle architecture permet de mieux répondre aux trois niveaux étatiques et aux exigences de numérisation telles que Once-Only et OneStop ?
-* Groupe spécialisé ANS Architectures de référence
+### Débat 2 Association eCH - Un groupe de Techies qui se fait plaisir ou un centre de compétence nécessaire pour la cyberadministration ?
+L'association eCH existe depuis plus de 20 ans et s'occupe de créer et gérer des normes pour l'interopérabilité dans la cyberadministration. Mais est-ce que eCH est bien connu des acteurs ? Que fait eCH aujourd'hui et quel est le développement de eCH dans les prochaines années ? Comme chacun peut trouver ce dont il a besoin pour ses projets ? 
+* [Denis Morel, Alliance Manager eCH](https://www.linkedin.com/in/denismorel/)
 ## Ateliers matinée 11:00 - 13:00 heures
 ### Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M
 Swissdec orchestre un écosystème de 130 000 entreprises qui transmettent chaque année 42 millions d'enregistrements aux autorités et aux assurances via une communication M2M. Quels sont les facteurs de succès qui permettent cela ? Comment la communication par portail et la communication M2M se complètent-elles, et comment Swissdec met-il l'interoperabilité en pratique ? 

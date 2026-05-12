@@ -7,7 +7,8 @@
 <link rel="prefetch" href="https://github.com/swiss/dps-architecture-work-group/wiki/Symposium-sur-l'Architecture-2026-Zurich">
 
 # Programm Architektursymposium Zürich 2. Juni 2026
-| Uhrzeit       | XL Space                  |  | Space          |  | Space                |  | Space               |
+Das Programm im XL Space wird simultan auf Deutsch oder Französisch übersetzt.
+| Uhrzeit       | XL Space                  |  | Large Space          |  | Small Space                |  | Medium Space               |
 |---------------|---------------------------|--|----------------|--|----------------------|--|---------------------|
 |               |                           |  |                |  |                      |  |                     |
 | 09:00 – 09:30 | Registrierung             |  |                |  |                      |  |                     |
@@ -42,7 +43,8 @@
 |               |                           |  |                |  |                      |  |                     |
 | 17:00 – 18:00 | Apéro & Networking        |
 # Programme Symposium sur l'Architecture, Zurich le 2 Juni 2026
-| Heures        | XL Space                  |  | Space          |  | Space              |  | Space            |
+La programme dans l'XL Space serait traduite simultanément en allemand ou en français.
+| Heures        | XL Space                  |  | Large Space          |  | Small Space              |  | Medium Space            |
 |---------------|---------------------------|--|----------------|--|--------------------|--|------------------|
 |               |                           |  |                |  |                    |  |                  |
 | 09:00 – 09:30 | Registration              |  |                |  |                    |  |                  |

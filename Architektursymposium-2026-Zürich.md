@@ -5,7 +5,7 @@
   - [Round Table 09.50 – 10.30 Uhr Von der Koordination zur gemeinsamen Gestaltung:](#round-table-0950--1030-uhr-von-der-koordination-zur-gemeinsamen-gestaltung)
   - [Debatten Vormittag 11:00 - 13:00](#debatten-vormittag-1100---1300)
     - [Debatte 1 «Organizational ID»](#debatte-1-organizational-id)
-    - [Debatte 2 Architektur zentral oder dezentral](#debatte-2-architektur-zentral-oder-dezentral)
+    - [Debatte 2 Der Verein eCH – Eine Gruppe von Technikfreaks, die sich selbst vergnügt, oder ein notwendiges Kompetenzzentrum für E-Government?](#debatte-2-der-verein-ech--eine-gruppe-von-technikfreaks-die-sich-selbst-vergnügt-oder-ein-notwendiges-kompetenzzentrum-für-e-government)
   - [Workshops Vormittag 11:00 - 13:00](#workshops-vormittag-1100---1300)
     - [Workshop 1 20 Jahre Swissdec: Erfolgsfaktoren unseres Ökosystems als Blueprint für digitale Ökosysteme in der M2M-Kommunikation](#workshop-1-20-jahre-swissdec-erfolgsfaktoren-unseres-ökosystems-als-blueprint-für-digitale-ökosysteme-in-der-m2m-kommunikation)
     - [Workshop 2 Interoperabilität durch Data Fabrics](#workshop-2-interoperabilität-durch-data-fabrics)
@@ -33,6 +33,7 @@
     - [FITKO Mehrwert Enterprise-Architektur, Geschichte der Deutschland-Architektur](#fitko-mehrwert-enterprise-architektur-geschichte-der-deutschland-architektur)
   - [Abschluss 16:45 - 16:55 Uhr](#abschluss-1645---1655-uhr)
 
+
 # Beiträge
 ## Begrüssung 09.30 – 09.50 Uhr
 * [Peppino Giarritta, Beauftragter von Bund und Kantonen für die Digitale Verwaltung Schweiz](https://www.linkedin.com/in/peppino-giarritta-19162588/)
@@ -50,9 +51,9 @@ Dieser Round Table bringt Vertreterinnen und Vertreter des Bundes und der Kanton
 ### Debatte 1 «Organizational ID»
 «Organizational ID» – respektive der Ausbau der Basisdienste mit semantischer Information zu Handlungsbevollmächtigungen und eine zur Verfügungstellung entsprechend nutzbarer Nachweise.
 * [Christian Heimann, Fachspezialist E-ID, Bundesamt für Polizei, fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
-### Debatte 2 Architektur zentral oder dezentral
-Welche Architektur kann die 3 Staatsebenen mit den Digitalisierungsanforderungen wie Once-Only, OneStop besser erfüllen?  
-* Vertiefungsgruppe DVS-Referenzarchitekturen.
+### Debatte 2 Der Verein eCH – Eine Gruppe von Technikfreaks, die sich selbst vergnügt, oder ein notwendiges Kompetenzzentrum für E-Government?
+Der Verein eCH besteht seit über 20 Jahren und befasst sich mit der Erstellung und Verwaltung von Standards für die Interoperabilität in E-Government. Aber ist eCH den Akteuren überhaupt bekannt? Was macht eCH heute und wie sieht die Entwicklung von eCH in den nächsten Jahren aus? Wie kann jeder das finden, was er für seine Projekte benötigt?  
+* [Denis Morel, Alliance Manager eCH](https://www.linkedin.com/in/denismorel/)
 ## Workshops Vormittag 11:00 - 13:00
 ### Workshop 1 20 Jahre Swissdec: Erfolgsfaktoren unseres Ökosystems als Blueprint für digitale Ökosysteme in der M2M-Kommunikation
 Swissdec orchestriert ein Ökosystem mit 130'000 Unternehmen, welche jährlich 42 Millionen Datensätze mittels M2M-Kommunikation an Behörden und Versicherungen übermitteln. Welche Erfolgsfaktoren ermöglichen dies? Wie ergänzen sich Portal- und M2M-Kommunikation und wie setzt Swissdec die Interoperabilität in der Praxis um? 
