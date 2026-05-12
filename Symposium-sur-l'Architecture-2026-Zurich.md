@@ -53,7 +53,7 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 « Organizational ID » – enrichissement des services de base par des informations sémantiques sur les délégations de pouvoirs et fourniture de preuves vérifiables et réutilisables.
 * [Christian Heimann, Fachspezialist E-ID, Office fédéral de la Police fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
 ### Débat 2 Association eCH - Un groupe de Techies qui se fait plaisir ou un centre de compétence nécessaire pour la cyberadministration ?
-L'association eCH existe depuis plus de 20 ans et s'occupe de créer et gérer des normes pour l'interopérabilité dans la cyberadministration. Mais est-ce que eCH est bien connu des acteurs ? Que fait eCH aujourd'hui et quel est le développement de eCH dans les prochaines années ? Comme chacun peut trouver ce dont il a besoin pour ses projets ? 
+L'association eCH existe depuis plus de 20 ans et s'occupe de créer et gérer des normes pour l'interopérabilité dans la cyberadministration. Mais est-ce que eCH est bien connu des acteurs ? Que fait eCH aujourd'hui et quel est le développement de eCH dans les prochaines années ? Comment chacun peut trouver ce dont il a besoin pour ses projets ? 
 * [Denis Morel, Alliance Manager eCH](https://www.linkedin.com/in/denismorel/)
 ## Ateliers matinée 11:00 - 13:00 heures
 ### Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M
