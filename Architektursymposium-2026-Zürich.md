@@ -123,4 +123,5 @@ Gemäss Unternehmensantlastungsgesetz UEG kann die Bundeskanzlei Standards für 
 Mit der [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/) hat der  IT-Planungsrat eine agile Organisation geschaffen, um die Digitalisierung der öffentlichen Verwaltung zielgerichtet zu koordinieren und voranzutreiben. Denn Bund und Länder sind sich einig: Deutschlands Verwaltung soll zu einem Spitzenreiter im Bereich der Digitalisierung werden.
 * [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
 ## Abschluss 16:45 - 16:55 Uhr
-* DVS-Arbeitsgruppe Architektur
+* [Andreas Spichiger, Leiter Architektur und Interoperabilität BK-DTI](https://www.linkedin.com/in/andreasspichiger/)
+* [Marcel Kessler, Bereichsleiter Architektur und Standardisierung DVS](https://www.linkedin.com/in/makessler/)
