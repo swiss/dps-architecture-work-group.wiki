@@ -93,7 +93,7 @@ Wie kann die Architektur zur Souveränität beitragen?
 * [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Workshops Nachmittag 14:00 - 15:30
 ### Workshop 3 Datenräume Referenzarchitektur – Praxistransfer
-Die Anlaufstelle Datenökosystem Schweiz hat die Referenzarchitektur für Datenräume in der Schweiz entwickelt. Im Workshop diskutieren wir die Referenzarchitektur und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
+Die Anlaufstelle Datenökosystem Schweiz hat das Leitbild für das Datenökosystem Schweiz entwickelt. Im Workshop diskutieren wir das Leitbild, gehen auf die Referenzarchitektur für Datenräume ein und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
 * [Felix Gille, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
 * [Christine Najar, Koordination, Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)

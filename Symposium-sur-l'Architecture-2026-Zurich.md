@@ -94,7 +94,7 @@ Comment l'architecture peut-elle contribuer à la souveraineté ?
 * [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Atelier après-midi 14:00 – 15:30
 ### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
-Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet.
+Le point de contact Écosystème de données Suisse a développé la vision pour l'écosystème de données suisse. Lors de l'atelier, nous discuterons de cette vision, aborderons l'architecture de référence pour les espaces de données et esquisserons ensemble le transfert dans la pratique ainsi que les prestations de soutien nécessaires à cet effet.
 * [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
 * [Christine Najar, Coordination, Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
