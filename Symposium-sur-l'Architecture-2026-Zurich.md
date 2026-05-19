@@ -97,8 +97,8 @@ Comment l'architecture peut-elle contribuer à la souveraineté ?
 Le point de contact Écosystème de données Suisse a développé l'architecture de référence pour les espaces de données en Suisse. Dans le cadre de cet atelier, nous discutons de l'architecture de référence et esquissons ensemble le transfert vers la pratique ainsi que les prestations de soutien nécessaires à cet effet.
 * [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
-* [Biljana Mladenovic, Business Developer Mobilité multimodale, Office fédéral des transports OFT](https://www.linkedin.com/in/mladenovicb/)
-* [Rich Lutz, Office fédéral des transports OFT](https://www.linkedin.com/in/richardanielutz/)
+* [Christine Najar, Coordination, Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
+* [Simon Rolli, Chef du service du registre foncier et des mensurations du Canton Bâle-Ville](https://www.linkedin.com/in/simon-rolli-819b7019b/)
 ## Exposés Applications métier 14:00 – 15:30 heures
 ### Applications métier alignées sur des architectures de référence
 Comment les architectures de référence facilitent-elles la conception et la réalisation d'applications métier ? Aperçu des applications Schengen.

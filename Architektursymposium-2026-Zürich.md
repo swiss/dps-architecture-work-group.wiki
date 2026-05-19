@@ -96,8 +96,8 @@ Wie kann die Architektur zur Souveränität beitragen?
 Die Anlaufstelle Datenökosystem Schweiz hat die Referenzarchitektur für Datenräume in der Schweiz entwickelt. Im Workshop diskutieren wir die Referenzarchitektur und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
 * [Felix Gille, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
-* [Biljana Mladenovic, Business Developer Multimodale Mobilität, Bundesamt für Verkehr BAV](https://www.linkedin.com/in/mladenovicb/)
-* [Rich Lutz, Bundesamt für Verkehr BAV](https://www.linkedin.com/in/richardanielutz/)
+* [Christine Najar, Koordination, Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
+* [Simon Rolli, Leiter Grundbuch- und Vermessungsamt Kanton Basel-Stadt](https://www.linkedin.com/in/simon-rolli-819b7019b/)
 ## Vorträge Fachanwendungen 14:00 - 15:30 Uhr
 ### Fachanwendungen auf Basis von Referenzarchitekturen
 Wie erleichtern die Referenzarchitekturen die Konzeption und den Bau von Fachanwendungen? Einblick in die Schengen-Anwendungen. 
