@@ -96,8 +96,8 @@ Wie kann die Architektur zur Souveränität beitragen?
 Die Anlaufstelle Datenökosystem Schweiz hat das Leitbild für das Datenökosystem Schweiz entwickelt. Im Workshop diskutieren wir das Leitbild, gehen auf die Referenzarchitektur für Datenräume ein und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
 * [Felix Gille, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
-* [Christine Najar, Koordination, Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
-* [Simon Rolli, Leiter Grundbuch- und Vermessungsamt Kanton Basel-Stadt](https://www.linkedin.com/in/simon-rolli-819b7019b/)
+* [Christine Najar, Koordination Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
+* [Simon Rolli, Präsident KGK, Konferenz der kantonalen Geoinformations­- und Katasterstellen](https://www.linkedin.com/in/simon-rolli-819b7019b/)
 ## Vorträge Fachanwendungen 14:00 - 15:30 Uhr
 ### Fachanwendungen auf Basis von Referenzarchitekturen
 Wie erleichtern die Referenzarchitekturen die Konzeption und den Bau von Fachanwendungen? Einblick in die Schengen-Anwendungen. 
@@ -114,7 +114,9 @@ Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungs
 * [Patrick Mäschli CTO Stadt Biel](https://www.linkedin.com/in/pmaeschli/)
 * [José Knaack Enerprise Architect, Kanton Genf](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
 ### Interoperable Portale dank Referenzarchitekturen
-* Vertiefungsgruppe-DVS Interoperable Portale
+Anhand verschiedener Beispiele wird der Betrag von Referenzarchitekturen für Portale und deren Interoperabilität dargesetellt.
+* [Hans Ulrich Wiedmer, Koordination Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/hans-ulrich-wiedmer/)
+* [Stephan Sutter CTO Bern ti&m](https://www.linkedin.com/in/stephansutter/)
 ### One-Stop- und Once-Only-Experience dank interoperablen Behördenportalen
 Gemäss Unternehmensantlastungsgesetz UEG kann die Bundeskanzlei Standards für die Interoperabilität von Behördenportalen als verbindlich erklären. Der Vortrag informiert über die Kriterien zur Auswahl von geeigneten Standards und die aktuelle Kandidatenliste.
 * [Alexander Kämpfer, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)

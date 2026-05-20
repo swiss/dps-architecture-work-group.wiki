@@ -97,8 +97,8 @@ Comment l'architecture peut-elle contribuer à la souveraineté ?
 Le point de contact Écosystème de données Suisse a développé la vision pour l'écosystème de données suisse. Lors de l'atelier, nous discuterons de cette vision, aborderons l'architecture de référence pour les espaces de données et esquisserons ensemble le transfert dans la pratique ainsi que les prestations de soutien nécessaires à cet effet.
 * [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
 * [Stefan Metzger, Co-Founder & CEO Beyond Civic](https://www.linkedin.com/in/stefan-p-metzger/)
-* [Christine Najar, Coordination, Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
-* [Simon Rolli, Chef du service du registre foncier et des mensurations du Canton Bâle-Ville](https://www.linkedin.com/in/simon-rolli-819b7019b/)
+* [Christine Najar, Coordination Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
+* [Simon Rolli, Président CGC, Conférence des services cantonaux de la Géoinformation et du Cadastre](https://www.linkedin.com/in/simon-rolli-819b7019b/)
 ## Exposés Applications métier 14:00 – 15:30 heures
 ### Applications métier alignées sur des architectures de référence
 Comment les architectures de référence facilitent-elles la conception et la réalisation d'applications métier ? Aperçu des applications Schengen.
@@ -115,7 +115,9 @@ L'extrait du registre des poursuites actuel se limite géographiquement au cercl
 * [Patrick Mäschli CTO Ville de Bienne](https://www.linkedin.com/in/pmaeschli/)
 * [José Knaack, Enerprise Architect, Canton Genève](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
 ### Interopérabilité des portails grâce aux architectures de référence
-* Groupe spécialisé Interopérabilité des portails du groupe de travail de l’ANS Architecture
+À l'aide de divers exemples, la contribution des architectures de référence pour les portails et leur interopérabilité sera présentée.
+* [Hans Ulrich Wiedmer, Coordination Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/hans-ulrich-wiedmer/)
+* [Stephan Sutter CTO Berne ti&m](https://www.linkedin.com/in/stephansutter/)
 ### Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables
 Conformément à la Loi fédérale sur l’allégement des coûts de la réglementation pour les entreprises (LACRE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels.
 * [Alexander Kämpfer, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
