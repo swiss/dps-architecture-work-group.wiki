@@ -124,7 +124,7 @@ Conformément à la Loi fédérale sur l’allégement des coûts de la régleme
 ## Keynote 16:00 – 16:45 heures 
 ### FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne
 Avec la [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/), le Conseil de planification informatique a créé une organisation agile afin de coordonner et de faire avancer de manière ciblée la numérisation de l'administration publique. En effet, le Bund et les Länder sont d'accord sur : l'administration allemande doit devenir un leader dans le domaine de la numérisation.
-* [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
+* [Jörg Kremer, Chef de service au Ministère hessois de la Numérisation et de l'Innovation](https://www.linkedin.com/in/kremerj%C3%B6rg/)
 ## Clôture 16:45 – 16:55 heures
 * [Andreas Spichiger, Responsable pour l'architécture et l'interopérabilité ChF-TNI](https://www.linkedin.com/in/andreasspichiger/)
 * [Marcel Kessler, Responsable Architecture & normalisation ANS](https://www.linkedin.com/in/makessler/)

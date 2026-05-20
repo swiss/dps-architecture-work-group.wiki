@@ -123,7 +123,7 @@ Gemäss Unternehmensantlastungsgesetz UEG kann die Bundeskanzlei Standards für 
 ## Keynote 16:00 – 16:45 Uhr 
 ### FITKO Mehrwert Enterprise-Architektur, Geschichte der Deutschland-Architektur
 Mit der [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/) hat der  IT-Planungsrat eine agile Organisation geschaffen, um die Digitalisierung der öffentlichen Verwaltung zielgerichtet zu koordinieren und voranzutreiben. Denn Bund und Länder sind sich einig: Deutschlands Verwaltung soll zu einem Spitzenreiter im Bereich der Digitalisierung werden.
-* [Jörg Kremer, FITKO](https://www.linkedin.com/in/kremerj%C3%B6rg/)
+* [Jörg Kremer, Referatsleiter Hess. Ministerium für Digitalisierung und Innovation](https://www.linkedin.com/in/kremerj%C3%B6rg/)
 ## Abschluss 16:45 - 16:55 Uhr
 * [Andreas Spichiger, Leiter Architektur und Interoperabilität BK-DTI](https://www.linkedin.com/in/andreasspichiger/)
 * [Marcel Kessler, Bereichsleiter Architektur und Standardisierung DVS](https://www.linkedin.com/in/makessler/)
