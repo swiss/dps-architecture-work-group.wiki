@@ -36,9 +36,12 @@
 
 # Exposés
 ## Mots de bienvenue 09.30 – 09.50 heures
+Espace: XL Space
 * [Peppino Giarritta, Chargé de mission de la Confédération et des cantons auprès de l'Administration numérique suisse (ANS)](https://www.linkedin.com/in/peppino-giarritta-19162588/)
 * [Alexander Barclay, Responsable pour la transformation et interopérabilité et délégué adjoint chez Chancellerie fédérale Secteur Transformation numérique et gouvernance de l'informatique (ChF-TNI)](https://www.linkedin.com/in/barclayalexander/)
 ## Round Table 09.50 – 10.30 heures De la coordination à la co-création :
+Espace: XL Space
+
 Repenser l’architecture d’entreprise publique.
 
 Cette table ronde réunira des représentant·es de la Confédération et des cantons pour explorer les conditions favorisant une co-création des architectures publiques. Il s’agira d’échanger sur les cultures et les méthodes qui influencent la conception de solutions partagées. L’objectif : identifier ensemble des pistes concrètes et des chantiers communs pour une architecture publique réellement collaborative.
@@ -49,6 +52,7 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 * [Olivier Baujard, Responsable du Service de Gouvernance chez Office Cantonal des Systèmes d’Information et du Numérique, Canton de Genève](https://www.linkedin.com/in/olivier-baujard-1673a57/)
 
 ## Débats matinée 11.00 – 13.00 heures 
+Espace Medium Space
 ### Débat 1 « Organizational ID » 
 « Organizational ID » – enrichissement des services de base par des informations sémantiques sur les délégations de pouvoirs et fourniture de preuves vérifiables et réutilisables.
 * [Christian Heimann, Fachspezialist E-ID, Office fédéral de la Police fedpol](https://www.linkedin.com/in/christian-heimann-ch/)
@@ -56,6 +60,7 @@ Cette table ronde réunira des représentant·es de la Confédération et des ca
 L'association eCH existe depuis plus de 20 ans et s'occupe de créer et gérer des normes pour l'interopérabilité dans la cyberadministration. Mais est-ce que eCH est bien connu des acteurs ? Que fait eCH aujourd'hui et quel est le développement de eCH dans les prochaines années ? Comment chacun peut trouver ce dont il a besoin pour ses projets ? 
 * [Denis Morel, Alliance Manager eCH](https://www.linkedin.com/in/denismorel/)
 ## Ateliers matinée 11:00 - 13:00 heures
+Espace Small Space
 ### Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M
 Swissdec orchestre un écosystème de 130 000 entreprises qui transmettent chaque année 42 millions d'enregistrements aux autorités et aux assurances via une communication M2M. Quels sont les facteurs de succès qui permettent cela ? Comment la communication par portail et la communication M2M se complètent-elles, et comment Swissdec met-il l'interoperabilité en pratique ? 
 * [Thomas Bächler, Directeur Swissdec](https://www.linkedin.com/in/thomas-b%C3%A4chler-18bb8b135/)
@@ -65,6 +70,7 @@ Comment les Data Fabrics peuvent accroître l'interopérabilité dans les archit
 * [Florian Wahl, CTO Adminity](https://www.linkedin.com/company/adminity-ch)
 * [Leonardo Moretti, CEO Adminity](https://www.linkedin.com/company/adminity-ch)
 ## Exposés Gestion d'Architecture 11:00 - 12:30 heures
+Espace XL Space
 ### Gestion d'Architecture ZH
 De la théorie à la mise en œuvre : comment l’architecture d’entreprise du Canton de Zurich construit l’avenir.
 
@@ -79,6 +85,7 @@ Le groupe spécialisé ANS Architectures de référence présente l'état actuel
 * [Andreas Spichiger, Responsable pour l'architécture et l'interopérabilité ChF-TNI](https://www.linkedin.com/in/andreasspichiger/)
 * [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 ## Exposés Souveraineté 11:00 – 12:30 heures
+Espace Large Space
 ### Maîtriser l’automatisation – pourquoi l’architecture est le levier de la transformation numérique
 Comment les architectures modernes, le Low-Code et le DevOps permettent aux administrations d'automatiser les processus, de réduire les dépendances et d'atteindre une véritable souveraineté numérique.
 * [Syrian Hadad, CTO Adesso avec 8 ans d'expérience au canton d'Argovie en tant que CTO et Head of Technology & Engineering](https://www.linkedin.com/in/syrian-hadad-4b8581a1/)
@@ -89,10 +96,12 @@ Quelle contribution les logiciels open source peuvent-ils apporter au défi de l
 Aperçu factuel des alternatives à M365 : aspects financiers, techniques, réglementaires et organisationnels dans le contexte de la souveraineté numérique – testés en pratique et centrés sur l'humain.
 * [René Fitterer, Eraneos Switzerland AG](https://www.linkedin.com/in/renefitterer/)
 ## Débat après-midi 14:00 – 15:00
+Espace Medium Space
 ### Débat 3 après-midi Souveraineté informatique aux niveaux des cantons, des communes et des villes
 Comment l'architecture peut-elle contribuer à la souveraineté ?
 * [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Atelier après-midi 14:00 – 15:30
+Espace Small Space
 ### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
 Le point de contact Écosystème de données Suisse a développé la vision pour l'écosystème de données suisse. Lors de l'atelier, nous discuterons de cette vision, aborderons l'architecture de référence pour les espaces de données et esquisserons ensemble le transfert dans la pratique ainsi que les prestations de soutien nécessaires à cet effet.
 * [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
@@ -100,6 +109,7 @@ Le point de contact Écosystème de données Suisse a développé la vision pour
 * [Christine Najar, Coordination Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/christine-najar-6062431/)
 * [Simon Rolli, Président CGC, Conférence des services cantonaux de la Géoinformation et du Cadastre](https://www.linkedin.com/in/simon-rolli-819b7019b/)
 ## Exposés Applications métier 14:00 – 15:30 heures
+Espace XL Space
 ### Applications métier alignées sur des architectures de référence
 Comment les architectures de référence facilitent-elles la conception et la réalisation d'applications métier ? Aperçu des applications Schengen.
 * [Peter Andres, Chief Technical Officer CTO ISC-EJPD](https://www.linkedin.com/in/peter-andres-b6626b134/)
@@ -111,6 +121,7 @@ Comment transformer les formulaires en ligne cantonaux et communaux en un guiche
 L'extrait du registre des poursuites actuel se limite géographiquement au cercle de poursuite de l'office des poursuites sollicité et donne ainsi une image incomplète de l'historique des poursuites d'une personne concernée. Avec le nouveau service BRA-CH, les données de poursuites d'une personne sont rassemblées auprès des offices des poursuites exactement pertinents pour un renseignement (il existe actuellement 347 offices des poursuites en Suisse). Cela permet d'obtenir un extrait du registre des poursuites complet et exhaustif.
 * [Marc Zweiacker, Bridgehouse Sàrl](https://www.linkedin.com/in/marc-zweiacker-b29616a4/)
 ## Exposés portails 14:00 – 15:30 heures
+Espace Large Space
 ### Vision cible des données de registre des personnes physiques 	
 * [Daniel Keller, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/daniel-keller-591b27240/)
 * [Patrick Mäschli CTO Ville de Bienne](https://www.linkedin.com/in/pmaeschli/)
@@ -123,9 +134,11 @@ L'extrait du registre des poursuites actuel se limite géographiquement au cercl
 Conformément à la Loi fédérale sur l’allégement des coûts de la réglementation pour les entreprises (LACRE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels.
 * [Alexander Kämpfer, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
 ## Keynote 16:00 – 16:45 heures 
+Espace XL Space
 ### FITKO – la valeur ajoutée d’enterprise architecture et genèse de l’architecture IT en Allemagne
 Avec la [FITKO (Föderale IT-Kooperation)](https://www.linkedin.com/company/fitko-f%C3%B6derale-it-kooperation/), le Conseil de planification informatique a créé une organisation agile afin de coordonner et de faire avancer de manière ciblée la numérisation de l'administration publique. En effet, le Bund et les Länder sont d'accord sur : l'administration allemande doit devenir un leader dans le domaine de la numérisation.
 * [Jörg Kremer, Chef de service au Ministère hessois de la Numérisation et de l'Innovation](https://www.linkedin.com/in/kremerj%C3%B6rg/)
 ## Clôture 16:45 – 16:55 heures
+Espace XL Space
 * [Andreas Spichiger, Responsable pour l'architécture et l'interopérabilité ChF-TNI](https://www.linkedin.com/in/andreasspichiger/)
 * [Marcel Kessler, Responsable Architecture & normalisation ANS](https://www.linkedin.com/in/makessler/)
