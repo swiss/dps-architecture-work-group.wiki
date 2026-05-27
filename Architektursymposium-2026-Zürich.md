@@ -104,6 +104,7 @@ Wie erleichtern die Referenzarchitekturen die Konzeption und den Bau von Fachanw
 * [Peter Andres, Chief Technical Officer CTO ISC-EJPD](https://www.linkedin.com/in/peter-andres-b6626b134/)
 ### Vom Formular zur Vorgangsverwaltung: Architektur für den digitalen One‑Stop‑Shop im Kanton Thurgau
 Wie wird aus kantonalen und kommunalen Online-Formularen ein gemeinsamer One‑Stop‑Shop für Dienstleistungen? Der Vortrag zeigt, wie wir mit einer Vorgangsverwaltung Prozesse Ende‑zu‑Ende denken, Zuständigkeiten zwischen Kanton und Gemeinden klären und Governance für eine nachhaltige Digitalisierung etablieren.
+* [Eva-Maria Boretti, Leiterin Kompetenzzentrum Digitale Verwaltung, Kanton Thurgau](https://www.linkedin.com/in/eva-maria-boretti-14b78b16/)
 * [Charles Chojnowski, Amt für Informatik, Kanton Thurgau](https://www.linkedin.com/in/dontbelate/)
 ### IT-Architektur für eine schweizweite Betreibungsauskunft aus dezentralen Datenbeständen in den Kantonen und Gemeinden
 Die heutige Betreibungsauskunft beschränkt sich geografisch auf den Betreibungskreis des angefragten Betreibungsamts und gibt somit ein unvollständiges Bild der Betreibungsgeschichte einer Zielperson ab. Mit dem neuen BRA-CH-Dienst werden die Betreibungsdaten einer Person aus genau den Betreibungsämtern zusammengestellt, die für eine Auskunft relevant sind (aktuell gibt es 347 Betreibungsämter). Damit wird eine umfassende und lückenlose Betreibungsauskunft ermöglicht.
