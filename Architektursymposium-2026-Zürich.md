@@ -127,8 +127,8 @@ Raum Large Space
 * [José Knaack Enerprise Architect, Kanton Genf](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
 ### Interoperable Portale dank Referenzarchitekturen
 Anhand verschiedener Beispiele wird der Betrag von Referenzarchitekturen für Portale und deren Interoperabilität dargesetellt.
-* [Hans Ulrich Wiedmer, Koordination Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/hans-ulrich-wiedmer/)
 * [Stephan Sutter CTO Bern ti&m](https://www.linkedin.com/in/stephansutter/)
+* [Hans Ulrich Wiedmer, Koordination Geo-Information und Services KOGIS, swisstopo](https://www.linkedin.com/in/hans-ulrich-wiedmer/)
 ### One-Stop- und Once-Only-Experience dank interoperablen Behördenportalen
 Gemäss Unternehmensantlastungsgesetz UEG kann die Bundeskanzlei Standards für die Interoperabilität von Behördenportalen als verbindlich erklären. Der Vortrag informiert über die Kriterien zur Auswahl von geeigneten Standards und die aktuelle Kandidatenliste.
 * [Alexander Kämpfer, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)

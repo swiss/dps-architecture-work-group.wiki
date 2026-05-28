@@ -128,8 +128,8 @@ Espace Large Space
 * [José Knaack, Enerprise Architect, Canton Genève](https://www.linkedin.com/in/jose-m-sanchez-knaack-565a65/)
 ### Interopérabilité des portails grâce aux architectures de référence
 À l'aide de divers exemples, la contribution des architectures de référence pour les portails et leur interopérabilité sera présentée.
-* [Hans Ulrich Wiedmer, Coordination Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/hans-ulrich-wiedmer/)
 * [Stephan Sutter CTO Berne ti&m](https://www.linkedin.com/in/stephansutter/)
+* [Hans Ulrich Wiedmer, Coordination Services et Informations Géographiques (COSIG), swisstopo](https://www.linkedin.com/in/hans-ulrich-wiedmer/)
 ### Expérience One-Stop et Once-Only grâce à des portails administratifs interopérables
 Conformément à la Loi fédérale sur l’allégement des coûts de la réglementation pour les entreprises (LACRE), la Chancellerie fédérale peut déclarer obligatoires les standards d'interopérabilité des portails administratifs. La présentation informe sur les critères de sélection des standards appropriés et la liste des candidats actuels.
 * [Alexander Kämpfer, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/alexander-kaempfer-itsallaboutbreathingoutagain/)
