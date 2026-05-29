@@ -60,7 +60,7 @@ Espace Medium Space
 L'association eCH existe depuis plus de 20 ans et s'occupe de créer et gérer des normes pour l'interopérabilité dans la cyberadministration. Mais est-ce que eCH est bien connu des acteurs ? Que fait eCH aujourd'hui et quel est le développement de eCH dans les prochaines années ? Comment chacun peut trouver ce dont il a besoin pour ses projets ? 
 * [Denis Morel, Alliance Manager eCH](https://www.linkedin.com/in/denismorel/)
 ## Ateliers matinée 11:00 - 13:00 heures
-Espace Small Space
+Espace Tokyo
 ### Atelier 1 20 ans de Swissdec : Les clés du succès de notre écosystème, un modèle pour les écosystèmes numériques en communication M2M
 Swissdec orchestre un écosystème de 130 000 entreprises qui transmettent chaque année 42 millions d'enregistrements aux autorités et aux assurances via une communication M2M. Quels sont les facteurs de succès qui permettent cela ? Comment la communication par portail et la communication M2M se complètent-elles, et comment Swissdec met-il l'interoperabilité en pratique ? 
 * [Thomas Bächler, Directeur Swissdec](https://www.linkedin.com/in/thomas-b%C3%A4chler-18bb8b135/)
@@ -101,7 +101,7 @@ Espace Medium Space
 Comment l'architecture peut-elle contribuer à la souveraineté ?
 * [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Atelier après-midi 14:00 – 15:30
-Espace Small Space
+Espace Tokyo
 ### Atelier 3 après-midi Architecture de référence des espaces de données – Transfert vers la pratique
 Le point de contact Écosystème de données Suisse a développé la vision pour l'écosystème de données suisse. Lors de l'atelier, nous discuterons de cette vision, aborderons l'architecture de référence pour les espaces de données et esquisserons ensemble le transfert dans la pratique ainsi que les prestations de soutien nécessaires à cet effet.
 * [Felix Gille, Architecte d'entreprise ChF-TNI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)

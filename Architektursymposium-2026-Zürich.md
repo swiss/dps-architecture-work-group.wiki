@@ -59,7 +59,7 @@ Raum Medium Space
 Der Verein eCH besteht seit über 20 Jahren und befasst sich mit der Erstellung und Verwaltung von Standards für die Interoperabilität in E-Government. Aber ist eCH den Akteuren überhaupt bekannt? Was macht eCH heute und wie sieht die Entwicklung von eCH in den nächsten Jahren aus? Wie kann jeder das finden, was er für seine Projekte benötigt?  
 * [Denis Morel, Alliance Manager eCH](https://www.linkedin.com/in/denismorel/)
 ## Workshops Vormittag 11:00 - 13:00
-Raum Small Space
+Raum Tokyo
 ### Workshop 1 20 Jahre Swissdec: Erfolgsfaktoren unseres Ökosystems als Blueprint für digitale Ökosysteme in der M2M-Kommunikation
 Swissdec orchestriert ein Ökosystem mit 130'000 Unternehmen, welche jährlich 42 Millionen Datensätze mittels M2M-Kommunikation an Behörden und Versicherungen übermitteln. Welche Erfolgsfaktoren ermöglichen dies? Wie ergänzen sich Portal- und M2M-Kommunikation und wie setzt Swissdec die Interoperabilität in der Praxis um? 
 * [Thomas Bächler, Geschäftsführer Swissdec](https://www.linkedin.com/in/thomas-b%C3%A4chler-18bb8b135/)
@@ -100,7 +100,7 @@ Raum Medium Space
 Wie kann die Architektur zur Souveränität beitragen?
 * [Fabian Ricklin, Fachgruppe Sourcing & Cloud, SwissICT](https://www.linkedin.com/in/fabian-ricklin-930b5657/)
 ## Workshops Nachmittag 14:00 - 15:30
-Raum Small Space
+Raum Tokyo
 ### Workshop 3 Datenräume Referenzarchitektur – Praxistransfer
 Die Anlaufstelle Datenökosystem Schweiz hat das Leitbild für das Datenökosystem Schweiz entwickelt. Im Workshop diskutieren wir das Leitbild, gehen auf die Referenzarchitektur für Datenräume ein und skizzieren gemeinsam den Praxistransfer sowie die dafür notwendigen Unterstützungsleistungen.
 * [Felix Gille, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/felix-gille-phd-5b10b680/)
