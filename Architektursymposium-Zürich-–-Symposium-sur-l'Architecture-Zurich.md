@@ -8,7 +8,7 @@
 
 # Programm Architektursymposium Zürich 2. Juni 2026
 Das Programm im XL Space wird simultan auf Deutsch oder Französisch übersetzt.
-| Uhrzeit       | XL Space                  |  | Large Space          |  | Tokyo                |  | Medium Space               |
+| Uhrzeit       | XL Space                  |  | Large Space          |  | Tokyo / Boston                |  | Medium Space               |
 |---------------|---------------------------|--|----------------|--|----------------------|--|---------------------|
 |               |                           |  |                |  |                      |  |                     |
 | 09:00 – 09:30 | Registrierung             |  |                |  |                      |  |                     |
@@ -44,7 +44,7 @@ Das Programm im XL Space wird simultan auf Deutsch oder Französisch übersetzt.
 | 17:00 – 18:00 | Apéro & Networking        |
 # Programme Symposium sur l'Architecture, Zurich le 2 Juni 2026
 La programme dans l'XL Space serait traduite simultanément en allemand ou en français.
-| Heures        | XL Space                  |  | Large Space          |  | Tokyo              |  | Medium Space            |
+| Heures        | XL Space                  |  | Large Space          |  | Tokyo / Boston             |  | Medium Space            |
 |---------------|---------------------------|--|----------------|--|--------------------|--|------------------|
 |               |                           |  |                |  |                    |  |                  |
 | 09:00 – 09:30 | Registration              |  |                |  |                    |  |                  |
