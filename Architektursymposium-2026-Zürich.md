@@ -86,7 +86,7 @@ Präsentation: [Architekturmanagement ZH](https://www.digitale-verwaltung-schwei
 Die Orchestrierung der digitalen Transformation setzt voraus, dass die strategischen, architektonischen und operativen Managementmodelle miteinander verknüpft werden. Die Fähigkeiten (Capabilities), als Kern des Geschäfts, stellen eine zentrale Achse im Vorgehen dar. Die Drehscheibe der Vision-2050 ermöglicht es, die Managementmodelle übereinanderzulegen.
 * [Louis Belle, Leiter Fachstelle Geschäftsarchitektur, Bundesamt für Statistik BFS](https://www.linkedin.com/in/louis-belle-5b52157/)
 
-Präsentation: [Capabilites Vision 2050](https://www.digitale-verwaltung-schweiz.ch/application/files/5517/8099/3820/2_Capabilites_Vision_2050.pdf)
+Präsentation: [Capabilites Vision 2050 (en français)](https://www.digitale-verwaltung-schweiz.ch/application/files/5517/8099/3820/2_Capabilites_Vision_2050.pdf)
 ### Referenzarchitekturen DVS
 Die Vertiefungsgruppe DVS-Referenzarchitekturen stellt den aktuellen Stand vor.
 * [Andreas Spichiger, Leiter Architektur und Interoperabilität BK-DTI](https://www.linkedin.com/in/andreasspichiger/)
@@ -109,7 +109,7 @@ Präsentation: []()
 Faktenbasierter Überblick zu Alternativen zu M365: finanzielle, technische, regulatorische und organisatorische Aspekte im Kontext digitaler Souveränität – praxisnah getestet und menschenzentriert.
 * [René Fitterer, Eraneos Switzerland AG](https://www.linkedin.com/in/renefitterer/)
 
-Präsentation: [Faktenbasierte_Analyse](https://www.digitale-verwaltung-schweiz.ch/application/files/6717/8100/4948/4_Faktenbasierte_Analyse.pdf)
+Präsentation: [Faktenbasierte Analyse](https://www.digitale-verwaltung-schweiz.ch/application/files/6717/8100/4948/4_Faktenbasierte_Analyse.pdf)
 ## Debatten Nachmittag 14:00 - 15:00
 Raum Medium Space
 ### Debatte 3 Souveränität der Informatik (Ebene: Kanton, Gemeinde oder Stadt)
