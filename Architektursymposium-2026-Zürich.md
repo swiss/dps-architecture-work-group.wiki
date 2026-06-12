@@ -70,19 +70,25 @@ Wie Data Fabrics die Interoperabilität in serviceorientierten Architekturen ste
 * [Leonardo Moretti, CEO Adminity](https://www.linkedin.com/company/adminity-ch)
 ## Vorträge Architekturmanagement 11:00 - 12:30 Uhr
 Raum XL Space
-### [Architekturmanagement ZH](https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8099/3683/1_Architekturmanagement_ZH.pdf)
+### Architekturmanagement ZH
 Von der Theorie zur Praxis: Wie die Unternehmensarchitektur des Kantons Zürich die Zukunft gestaltet.
 
 Einblick in die Entwicklung der Unternehmensarchitektur im Kanton Zürich: Was hat funktioniert, was nicht – und wie wir heute strategisch und organisatorisch aufgestellt sind.
 * [Juan Antonio Hernández Bonilla, Lead Enterprise Architect, Amt für Informatik Kanton Zürich](https://www.linkedin.com/in/juan-antonio-hern%C3%A1ndez-bonilla-247b306a/)
 * [Lars Händler, Enterprise Architect, Staatskanzlei Kanton Zürich](https://www.linkedin.com/in/lars-haendler/)
-### [Das Capabilities-Management in die Architekturvision 2050 integrieren](https://www.digitale-verwaltung-schweiz.ch/application/files/5517/8099/3820/2_Capabilites_Vision_2050.pdf)
+
+Präsentation: [Architekturmanagement ZH](https://www.digitale-verwaltung-schweiz.ch/application/files/6017/8099/3683/1_Architekturmanagement_ZH.pdf)
+### Das Capabilities-Management in die Architekturvision 2050 integrieren
 Die Orchestrierung der digitalen Transformation setzt voraus, dass die strategischen, architektonischen und operativen Managementmodelle miteinander verknüpft werden. Die Fähigkeiten (Capabilities), als Kern des Geschäfts, stellen eine zentrale Achse im Vorgehen dar. Die Drehscheibe der Vision-2050 ermöglicht es, die Managementmodelle übereinanderzulegen.
 * [Louis Belle, Leiter Fachstelle Geschäftsarchitektur, Bundesamt für Statistik BFS](https://www.linkedin.com/in/louis-belle-5b52157/)
-### [Referenzarchitekturen DVS](https://www.digitale-verwaltung-schweiz.ch/application/files/8617/8099/3685/3_Referenzarchitekturen.pdf) 
+
+Präsentation: [Capabilites Vision 2050](https://www.digitale-verwaltung-schweiz.ch/application/files/5517/8099/3820/2_Capabilites_Vision_2050.pdf)
+### Referenzarchitekturen DVS
 Die Vertiefungsgruppe DVS-Referenzarchitekturen stellt den aktuellen Stand vor.
 * [Andreas Spichiger, Leiter Architektur und Interoperabilität BK-DTI](https://www.linkedin.com/in/andreasspichiger/)
 * [Daniel Keller, Unternehmensarchitekt BK-DTI](https://www.linkedin.com/in/daniel-keller-591b27240/)
+
+Präsentation: [Referenzarchitekturen](https://www.digitale-verwaltung-schweiz.ch/application/files/8617/8099/3685/3_Referenzarchitekturen.pdf) 
 ## Vorträge Souveränität 11:00 - 12:30 Uhr
 Raum Large Space
 ### Souverän durch Automation – warum Architektur der Schlüssel zur digitalen Transformation ist
