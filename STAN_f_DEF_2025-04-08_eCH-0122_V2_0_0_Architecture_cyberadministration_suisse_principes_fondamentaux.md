@@ -227,7 +227,7 @@ Approuvé: le document a été approuvé par le Comité des experts. Il a pouvoi
 La stratégie suisse de cyberadministration a pour but déclaré la coopération numérique des autorités avec leurs partenaires \[stratégie\]. En conséquence, la Confédération, les cantons et les communes doivent être en mesure de créer, de façon autonome, des modules de solution qui, une fois assemblés, constituent une offre de cyberadministration opérationnelle, facilement accessible et utilisable de manière efficace par les clients. Les autorités entre elles devraient pouvoir échanger des informations par voie numérique et les traiter sans rupture de supports. Dès lors que cela s’avère possible et judicieux, les solutions proposées doivent être utilisées à plusieurs reprises et les erreurs de construction évitées.
 
 <figure>
-<img src="./media/0122-fr-image1.png" style="width:3.86614in;height:3.84667in" />
+<img src="media/eCH-0122-20-fr-001.png" style="width:3.86614in;height:3.84667in" />
 <figcaption><p><span id="_Toc195274605" class="anchor"></span>Figure 1: Champ d’application</p></figcaption>
 </figure>
 
@@ -320,7 +320,7 @@ Le présent chapitre a pour objet d’étude le système suisse de (cyber)admini
 Les parties prenantes sont des individus ou organisations qui défendent les intérêts et préoccupations (concerns) relatifs à l’architecture d’un système et qui affichent une certaine vision de l’architecture.
 
 <figure>
-<img src="./media/0122-fr-image2.png" style="width:6.88958in;height:4.17361in" />
+<img src="media/eCH-0122-20-fr-002.png" style="width:6.88958in;height:4.17361in" />
 <figcaption><p><span id="_Toc195274606" class="anchor"></span>Figure 2: Parties prenantes dans le système de cyberadministration suisse.</p></figcaption>
 </figure>
 
@@ -349,7 +349,7 @@ La numérisation permet de réaliser tout ou partie des prestations des autorit�
 Le positionnement de la prestation numérique en appui de la prestation des autorités et des fonctions et processus d’affaires représente un aspect majeur de l’architecture. La figure 3 illustre les relations entre les principaux éléments de l’architecture.
 
 <figure>
-<img src="./media/0122-fr-image3.png" style="width:5.66929in;height:2.66441in" />
+<img src="media/eCH-0122-20-fr-003.png" style="width:5.66929in;height:2.66441in" />
 <figcaption><p><span id="_Toc195274607" class="anchor"></span>Figure 3: Objets d’information concernant la fourniture de prestations</p></figcaption>
 </figure>
 
@@ -357,33 +357,31 @@ Les relations illustrées par la figure 3 sont expliquées par les points d’é
 
 1.  Les prestations des autorités sont réalisées au travers de fonctions d’affaires et de processus d’affaires.
 
-<!-- -->
+2.  Si les fonctions d’affaires sont servies par des processus, elles peuvent toutefois être également des composants (activités) à l’intérieur d’un processus. À chaque étape, des interactions et des échanges d’informations ont lieu entre les personnes et les équipes à différents niveaux des organisations et, éventuellement, avec différentes fonctions.
 
-4.  Si les fonctions d’affaires sont servies par des processus, elles peuvent toutefois être également des composants (activités) à l’intérieur d’un processus. À chaque étape, des interactions et des échanges d’informations ont lieu entre les personnes et les équipes à différents niveaux des organisations et, éventuellement, avec différentes fonctions.
+3.  Les fonctions d’affaires (et donc les processus d’affaires) peuvent être appuyées par d’autres prestations d’affaires ou numériques.
 
-5.  Les fonctions d’affaires (et donc les processus d’affaires) peuvent être appuyées par d’autres prestations d’affaires ou numériques.
+4.  Les prestations numériques peuvent être des réalisations de prestations des autorités.
 
-6.  Les prestations numériques peuvent être des réalisations de prestations des autorités.
+5.  Les prestations numériques peuvent appuyer ou servir les fonctions d’affaires ou les processus d’affaires.
 
-7.  Les prestations numériques peuvent appuyer ou servir les fonctions d’affaires ou les processus d’affaires.
+6.  Les prestations numériques peuvent appuyer ou servir d’autres prestations numériques.
 
-8.  Les prestations numériques peuvent appuyer ou servir d’autres prestations numériques.
+7.  Le prestataire rend possible la fourniture et le fonctionnement de la prestation.
 
-9.  Le prestataire rend possible la fourniture et le fonctionnement de la prestation.
+8.  Le prestataire peut être responsable d’un service numérique.
 
-10. Le prestataire peut être responsable d’un service numérique.
+9.  Les informations d’affaires sont importantes à la bonne exécution d’une prestation.
 
-11. Les informations d’affaires sont importantes à la bonne exécution d’une prestation.
+10. Les processus d’affaires et les fonctions d’affaires ont accès aux informations d’affaires : les informations d’affaires sont créées et traitées dans le cadre de processus d’affaires.
 
-12. Les processus d’affaires et les fonctions d’affaires ont accès aux informations d’affaires : les informations d’affaires sont créées et traitées dans le cadre de processus d’affaires.
+11. Les informations d’affaires sont constituées d’objets d’affaires. Les objets d’affaires sont des unités conceptuelles qui revêtent une certaine importance dans le cadre des processus de prestations des autorités.
 
-13. Les informations d’affaires sont constituées d’objets d’affaires. Les objets d’affaires sont des unités conceptuelles qui revêtent une certaine importance dans le cadre des processus de prestations des autorités.
+12. La principale représentation des informations d’affaires repose sur des documents et jeux de données. Les représentations de documents et de jeux de données englobent un large éventail de classifications, dont des formulaires, des publications, des feuilles de calcul, des organigrammes, etc.
 
-14. La principale représentation des informations d’affaires repose sur des documents et jeux de données. Les représentations de documents et de jeux de données englobent un large éventail de classifications, dont des formulaires, des publications, des feuilles de calcul, des organigrammes, etc.
+13. Dans le monde numérique, tous les objets d’affaires et leurs représentations sont mis en œuvre comme données.
 
-15. Dans le monde numérique, tous les objets d’affaires et leurs représentations sont mis en œuvre comme données.
-
-16. Tous les acteurs modélisés sont de potentiels utilisateurs des éléments qui prennent part à la fourniture de prestations. Les acteurs peuvent favoriser ou exécuter les prestations. Cette classification des acteurs n’est pas présentée de manière explicite dans le modèle; dans le reste du document, la distinction entre les deux catégories est néanmoins implicite.
+14. Tous les acteurs modélisés sont de potentiels utilisateurs des éléments qui prennent part à la fourniture de prestations. Les acteurs peuvent favoriser ou exécuter les prestations. Cette classification des acteurs n’est pas présentée de manière explicite dans le modèle; dans le reste du document, la distinction entre les deux catégories est néanmoins implicite.
 
 Dans la description des relations introduites proposée ci-dessus, l’on constate l’existence de dépendances hiérarchiques et d’imbrications des processus et fonctions au cœur de l’administration publique (deuxième point). Un exemple simple tiré du secteur de la santé et de la finance offre une bonne illustration de ce cas de figure: les processus de gestion d’une pandémie par les autorités peuvent impliquer l’analyse de données statistiques en rapport avec la propagation de la maladie ou l’aide financière accordée aux entreprises en proie aux difficultés provoquées par la crise sanitaire. Ces fonctions sont assurées par d’autres processus et intègrent d’autres fonctions servant à collecter, vérifier, combiner, analyser, corriger, corréler et annoncer les données d’un cas ou à octroyer des crédits aux PME demandeuses d’un soutien financier. On retrouve des dépendances hiérarchiques semblables dans l’ensemble des domaines de l’administration publique, y compris la justice, la sécurité publique, l’éducation, la mobilité, etc.
 
@@ -547,12 +545,12 @@ Les relations entre les parties prenantes et les personnes ou organisations conc
 La figure 4 illustre un exemple concret tiré du secteur de la santé: des organisations partenaires (caisses-maladie) sont impliquées comme parties prenantes et des personnes physiques comme parties concernées (en qualité de patients par exemple).
 
 <figure>
-<img src="./media/0122-fr-image4.png" style="width:4.72441in;height:3.32166in" />
+<img src="media/eCH-0122-20-fr-004.png" style="width:4.72441in;height:3.32166in" />
 <figcaption><p><span id="_Ref171420145" class="anchor"></span>Figure 4 Parties prenantes, objectifs et personnes concernées</p></figcaption>
 </figure>
 
 <figure>
-<img src="./media/0122-fr-image5.png" style="width:5.90551in;height:1.66748in" />
+<img src="media/eCH-0122-20-fr-005.png" style="width:5.90551in;height:1.66748in" />
 <figcaption><p><span id="_Toc195274609" class="anchor"></span>Figure 5 Parties prenantes, objectifs et personnes concernées: exemple Assurance-maladie</p></figcaption>
 </figure>
 
@@ -561,7 +559,7 @@ La figure 4 illustre un exemple concret tiré du secteur de la santé: des organ
 Un autre exemple permet d’entrer dans les interactions et les flux de données entre les différents niveaux de l’administration publique.
 
 <figure>
-<img src="./media/0122-fr-image6.jpeg" style="width:6.88958in;height:4.15764in" />
+<img src="media/eCH-0122-20-fr-006.jpeg" style="width:6.88958in;height:4.15764in" />
 <figcaption><p><span id="_Toc195274610" class="anchor"></span>Figure 6: Parties prenantes, objectifs et personnes et organisations concernées : processus de permis de construire</p></figcaption>
 </figure>
 
@@ -595,7 +593,7 @@ Notre modèle peut être étendu à diverses catégories d’acteurs. On disting
 
 La fourniture de prestations des autorités peut être modélisée comme capacité d’affaires ou processus d’affaires.
 
-Dans ce document, nous mettons à disposition le modèle qui pose les prestations de services comme réalisations des capacités d’affaires et des objectifs administratifs. Ces capacités d’affaires et objectifs administratifs sont définis par la législation. <img src="./media/0122-fr-image7.png" style="width:6.10236in;height:5.58495in" />
+Dans ce document, nous mettons à disposition le modèle qui pose les prestations de services comme réalisations des capacités d’affaires et des objectifs administratifs. Ces capacités d’affaires et objectifs administratifs sont définis par la législation. <img src="media/eCH-0122-20-fr-007.png" style="width:6.10236in;height:5.58495in" />
 
 <span id="_Toc195274611" class="anchor"></span>Figure 7 Modèle de données du traitement des affaires
 
@@ -612,7 +610,7 @@ Les **éléments d’information** sont les jeux de données qui décrivent les 
 Les **objets d’interface** sont des jeux de données qui sont échangés entre domaines et contiennent une vue des données de l’objet du monde réel pertinente dans tous les domaines concernés par la communication.
 
 <figure>
-<img src="./media/0122-fr-image8.png" style="width:6.30069in;height:1.97361in" />
+<img src="media/eCH-0122-20-fr-008.png" style="width:6.30069in;height:1.97361in" />
 <figcaption><p><span id="_Toc195274612" class="anchor"></span>Figure 8: Schéma de distinction</p></figcaption>
 </figure>
 
@@ -621,7 +619,7 @@ Les **objets d’interface** sont des jeux de données qui sont échangés entre
 Ce schéma de distinction peut être appliqué aux sujets.
 
 <figure>
-<img src="./media/0122-fr-image9.png" style="width:6.09375in;height:2.84028in" />
+<img src="media/eCH-0122-20-fr-009.png" style="width:6.09375in;height:2.84028in" />
 <figcaption><p><span id="_Toc195274613" class="anchor"></span>Figure 9: Modèle de coopération entre les organisations.</p></figcaption>
 </figure>
 
@@ -675,7 +673,7 @@ Le concept de Self Sovereign Identity (SSI) n’est pas traité dans ce document
 **Modélisation du mandat**
 
 <figure>
-<img src="./media/0122-fr-image10.png" style="width:6.85039in;height:5.20594in" />
+<img src="media/eCH-0122-20-fr-010.png" style="width:6.85039in;height:5.20594in" />
 <figcaption><p><span id="_Toc195274614" class="anchor"></span>Figure 10 Business et élément d’application du mandat</p></figcaption>
 </figure>
 
@@ -692,7 +690,7 @@ Ceux-ci, tous les éléments actifs ou comportementaux et le reste des élément
 La couche sémantique peut contenir des objets d’affaires, des représentations, des données et des artefacts. Les processus, fonctions, services (Business et Digital), personnes, unités organisationnelles, composants, applications, etc. ne font pas partie de la couche sémantique.
 
 <figure>
-<img src="./media/0122-fr-image11.png" style="width:6.69291in;height:5.76768in" />
+<img src="media/eCH-0122-20-fr-011.png" style="width:6.69291in;height:5.76768in" />
 <figcaption><p><span id="_Toc195274615" class="anchor"></span>Figure 11 Couches sémantiques et techniques du document</p></figcaption>
 </figure>
 
@@ -712,15 +710,13 @@ Il est attendu du bénéficiaire de prestations qu’il
 
 1.  trouve des informations concernant les prestations disponibles, leurs points d’accès et leurs canaux de mise à disposition,
 
-<!-- -->
+2.  puisse déclencher le cas d’affaires, participer à son traitement et obtenir la prestation,
 
-17. puisse déclencher le cas d’affaires, participer à son traitement et obtenir la prestation,
+3.  puisse effectuer des paiements,
 
-18. puisse effectuer des paiements,
+4.  puisse répondre aux exigences de conformité en matière de sécurité,
 
-19. puisse répondre aux exigences de conformité en matière de sécurité,
-
-20. puisse se procurer une identité électronique et l’utiliser pour l’authentification, l’autorisation et la signature.
+5.  puisse se procurer une identité électronique et l’utiliser pour l’authentification, l’autorisation et la signature.
 
 Ces activités doivent être soutenues par l’administration publique dans de multiples domaines. Par conséquent, l’introduction et l’extension des capacités d’affaires appropriées en devient une nécessité afin d’aider le bénéficiaire de prestations. L’architecture a vocation à définir des règles et des modèles pour la normalisation interdomaines des capacités d’affaires, des processus et des informations en vue de permettre la réalisation et l’application cohérentes des exigences précédemment évoquées.
 
@@ -729,7 +725,7 @@ Ces activités doivent être soutenues par l’administration publique dans de m
 La [Figure 12](#_Ref168067479) offre une vue d’ensemble des capacités que doivent couvrir les autorités suisses. Les capacités d’affaires relatives au traitement des affaires revêtant une importance centrale, elles sont traitées séparément dans le chapitre suivant.
 
 <figure>
-<img src="./media/0122-fr-image12.png" style="width:6.88958in;height:7.27577in" />
+<img src="media/eCH-0122-20-fr-012.png" style="width:6.88958in;height:7.27577in" />
 <figcaption><p><span id="_Ref168067479" class="anchor"></span>Figure 12: Capacités d’affaires des autorités</p></figcaption>
 </figure>
 
@@ -860,7 +856,7 @@ La stratégie de cyberadministration donne la priorité au traitement numérique
 L’interopérabilité est traitée en conformité avec le cadre d’interopérabilité européen (EIF), version du 23 mars 2017. \[EIF\]. L’EIF inclut les éléments suivants: un modèle, quatre couches d’interopérabilité, douze principes et 47 recommandations[^2].
 
 <figure>
-<img src="./media/0122-fr-image13.png" style="width:3.53103in;height:3.31307in" />
+<img src="media/eCH-0122-20-fr-013.png" style="width:3.51933in;height:3.30208in" />
 <figcaption><p><span id="_Toc195274618" class="anchor"></span>Figure 14 Composants EIF</p></figcaption>
 </figure>
 
@@ -897,7 +893,7 @@ L’architecture et les modèles d’ébauche définis dans la norme eCH-0122 s�
 La coopération entre organisations, en particulier au moyen de systèmes numériques, passe inéluctablement par des accords et des réglementations. Compte tenu des 3000 acteurs actifs dans le contexte des autorités suisses, des accords bilatéraux ne sauraient suffire. Les autorités qui collaborent doivent au contraire se réunir en communautés d’interaction et instaurer l’interopérabilité au sein de cette communauté. L’\[EIF\] distingue 4 niveaux d’interopérabilité:
 
 <figure>
-<img src="./media/0122-fr-image14.png" style="width:5.01042in;height:2.55208in" />
+<img src="media/eCH-0122-20-fr-014.png" style="width:5.01042in;height:2.55208in" />
 <figcaption><p><span id="_Toc195274619" class="anchor"></span>Figure 15 Modèle d’interopérabilité</p></figcaption>
 </figure>
 
@@ -970,7 +966,7 @@ Description:
 Le partenaire (affiliate/autorité) A est le fournisseur d’une prestation A. La prestation A utilise la solution A. La solution A utilise l’infrastructure A. Le partenaire A met à disposition le service A ou la solution A ou l’infrastructure A.
 
 <figure>
-<img src="./media/0122-fr-image15.png" style="width:6.88958in;height:1.52197in" />
+<img src="media/eCH-0122-20-fr-015.png" style="width:6.88958in;height:1.52197in" />
 <figcaption><p><span id="_Toc195274620" class="anchor"></span>Figure 16 Provider Consumer</p></figcaption>
 </figure>
 
@@ -978,16 +974,14 @@ Il y a trois façons pour le partenaire (affiliate/autorité) B d’être consom
 
 1.  Le partenaire B consomme la prestation du partenaire A.
 
-<!-- -->
+2.  Le partenaire B fournit la prestation B. Cette prestation utilise la solution A du partenaire A.
 
-21. Le partenaire B fournit la prestation B. Cette prestation utilise la solution A du partenaire A.
-
-22. Le partenaire B fournit la prestation B. Cette prestation utilise la solution B mise à disposition par le partenaire B. La solution B utilise l’infrastructure A mise à disposition par le partenaire A.
+3.  Le partenaire B fournit la prestation B. Cette prestation utilise la solution B mise à disposition par le partenaire B. La solution B utilise l’infrastructure A mise à disposition par le partenaire A.
 
 Comme cela a été évoqué dans les chapitres précédents, le prestataire peut mettre à disposition des prestations numériques directement sans proposer de prestations, quelles qu’elles soient, qui dépendent d’activités et de processus manuels. Dans ce cas, le prestataire peut mettre à disposition des prestations numériques au niveau de l’application et de l’infrastructure.
 
 <figure>
-<img src="./media/0122-fr-image16.png" style="width:6.69291in;height:2.3599in" />
+<img src="media/eCH-0122-20-fr-016.png" style="width:6.69291in;height:2.3599in" />
 <figcaption><p><span id="_Toc195274621" class="anchor"></span>Figure 17 Provider-Consumer de services numériques</p></figcaption>
 </figure>
 
@@ -1014,7 +1008,7 @@ La figure 16 comporte une liste de plusieurs combinaisons courantes pour le mod�
   - p. ex. un service de chiffrement favorise la signature numérique des documents.
 
 <figure>
-<img src="./media/0122-fr-image17.png" style="width:3.93701in;height:2.7265in" />
+<img src="media/eCH-0122-20-fr-017.png" style="width:3.93701in;height:2.7265in" />
 <figcaption><p><span id="_Toc195274622" class="anchor"></span>Figure 18 Quelques combinaisons Provider-Consumer importantes</p></figcaption>
 </figure>
 
@@ -1055,7 +1049,7 @@ Les points suivants doivent être pris en compte au moment de mettre en œuvre c
 Dans le diagramme qui suit, nous proposons les modèles permettant de fournir un accès transitoire (temporaire) exclusif aux ressources d’affaires et d’infrastructure. Plusieurs autorités peuvent être impliquées dans ce scénario.
 
 <figure>
-<img src="./media/0122-fr-image18.png" style="width:6.69291in;height:2.15406in" />
+<img src="media/eCH-0122-20-fr-018.png" style="width:6.69291in;height:2.15406in" />
 <figcaption><p><span id="_Toc195274623" class="anchor"></span>Figure 19 Scénarios Loaned-Asset</p></figcaption>
 </figure>
 
@@ -1064,7 +1058,7 @@ Le Loaned-Asset peut contenir des éléments tirés du niveau stratégique: plus
 Dans le diagramme suivant, nous mettons à disposition une liste d’exemples de ce type de relations dans ArchiMate.
 
 <figure>
-<img src="./media/0122-fr-image19.png" style="width:2.96801in;height:3.8in" />
+<img src="media/eCH-0122-20-fr-019.png" style="width:2.96801in;height:3.8in" />
 <figcaption><p><span id="_Toc195274624" class="anchor"></span>Figure 20 Exemples de Loaned-Asset dans ArchiMate</p></figcaption>
 </figure>
 
@@ -1086,11 +1080,9 @@ Les exemples ci-dessus illustrent ce qui suit:
 
 1.  Il existe différents échelons auxquels les exigences applicables peuvent être les mêmes dans toutes les unités d’organisation.
 
-<!-- -->
+2.  Il existe divers degrés de conformité des différentes implémentations avec les exigences communes.
 
-23. Il existe divers degrés de conformité des différentes implémentations avec les exigences communes.
-
-24. Les exigences peuvent en outre être regroupées en différents segments, chaque segment d’exigence pouvant être appliqué à un autre groupe de membres de la fédération.
+3.  Les exigences peuvent en outre être regroupées en différents segments, chaque segment d’exigence pouvant être appliqué à un autre groupe de membres de la fédération.
 
 Dans tous les cas de figure, toutes les organisations membres (unités d’organisation) apportent leurs propres mises en œuvre pour une partie commune des exigences.
 
@@ -1111,14 +1103,14 @@ Dans ce cas, les prestations des partenaires A et B constituent des réalisation
 Les exigences relatives à la création et à la mise en œuvre des services de l’administration publique sont fixées par les autorités. Elles apparaissent dans une couche distincte, celle du cadre juridique. Ces exigences prennent généralement la forme de directives ou d’ordres juridiques, dont des lois, règlements, ordonnances, prescriptions administratives, directives, décisions judiciaires, approches, priorités de financement, etc. Ces directives et ordres juridiques sont représentés dans notre modèle par l’unité opérationnelle Réglementations.
 
 <figure>
-<img src="./media/0122-fr-image20.png" style="width:6.69291in;height:2.87364in" />
+<img src="media/eCH-0122-20-fr-020.png" style="width:6.69291in;height:2.87364in" />
 <figcaption><p><span id="_Toc195274625" class="anchor"></span>Figure 21 Fédération prestation d’affaires (cas de base)</p></figcaption>
 </figure>
 
 De plus, les partenaires A et B mettent à disposition des services numérisés comme partie de leur offre aux bénéficiaires de leurs prestations. Dans un environnement fédéré, l’autorité centralisée peut mettre à disposition des exigences pour les services numérisés. De manière générale, ces exigences couvrent les définitions de normes pour la communication entre les différents services numériques (voir modèles de normalisation). Les services numérisés peuvent avoir leur propre implémentation individuelle pour les exigences communes.
 
 <figure>
-<img src="./media/0122-fr-image21.png" style="width:6.85039in;height:3.0009in" />
+<img src="media/eCH-0122-20-fr-021.png" style="width:6.85039in;height:3.0009in" />
 <figcaption><p><span id="_Toc195274626" class="anchor"></span>Figure 22 Fédération prestation numérique (cas de base)</p></figcaption>
 </figure>
 
@@ -1153,14 +1145,14 @@ En tout état de cause, une représentation commune dans la couche sémantique i
 #### Exigences et présentations d’informations spécialisées
 
 <figure>
-<img src="./media/0122-fr-image22.png" style="width:6.69291in;height:3.29632in" />
+<img src="media/eCH-0122-20-fr-022.png" style="width:6.69291in;height:3.29632in" />
 <figcaption><p><span id="_Toc195274627" class="anchor"></span>Figure 23 Fédération prestation d’affaires (cas étendu)</p></figcaption>
 </figure>
 
 Il existe différentes façons d’étendre le modèle de base. Le cas où les membres de la fédération élargissent à leur manière les exigences légales de l’autorité centralisée est un cas typique d’extension. La représentation des informations traitées par chacun des membres peut elle aussi être élargie sur la base d’exigences légales supplémentaires.
 
 <figure>
-<img src="./media/0122-fr-image23.png" style="width:6.69291in;height:3.44004in" />
+<img src="media/eCH-0122-20-fr-023.png" style="width:6.69291in;height:3.44004in" />
 <figcaption><p><span id="_Toc195274628" class="anchor"></span>Figure 24 Fédération prestation numérique (cas étendu)</p></figcaption>
 </figure>
 
@@ -1189,12 +1181,12 @@ De tels modèles recourent au modèle fédéré pour la structure interne en com
 Toutefois, l’offre de services numériques séparément par chaque commune d’un canton est une pratique plutôt inhabituelle. Si les villes plus importantes peuvent choisir de proposer leurs propres services numériques, la majorité des communes de moindre taille préfèrent s’appuyer sur des services numériques fournis par le canton ou un fournisseur commun qui recourt à des modèles de coopération.
 
 <figure>
-<img src="./media/0122-fr-image24.png" style="width:6.07158in;height:3.78125in" />
+<img src="media/eCH-0122-20-fr-024.png" style="width:6.07158in;height:3.78125in" />
 <figcaption><p><span id="_Toc195274629" class="anchor"></span>Figure 25 Fédération prestation numérique (environnements fédéraux imbriqués)</p></figcaption>
 </figure>
 
 <figure>
-<img src="./media/0122-fr-image25.png" style="width:6.69291in;height:4.15046in" />
+<img src="media/eCH-0122-20-fr-025.png" style="width:6.69291in;height:4.15046in" />
 <figcaption><p><span id="_Toc195274630" class="anchor"></span>Figure 26 Fédération prestation numérique (environnements fédéraux imbriqués II)</p></figcaption>
 </figure>
 
@@ -1207,7 +1199,7 @@ Il existe également une normalisation similaire entre les services de différen
 La normalisation est introduite dans chaque domaine de l’administration, autrement dit les services au sein d’une même administration ont recours aux mêmes représentations et normes pour les informations qu’ils échangent entre eux. Différents domaines sont susceptibles d’adopter des représentations et des normes de données distinctes pour leurs services. Cela s’explique par le fait que ces différents domaines s’appuient sur des exigences de domaine qui ne sont pas identiques, et génèrent des informations différentes.
 
 <figure>
-<img src="./media/0122-fr-image26.png" style="width:6.69291in;height:2.72704in" />
+<img src="media/eCH-0122-20-fr-026.png" style="width:6.69291in;height:2.72704in" />
 <figcaption><p><span id="_Toc195274631" class="anchor"></span>Figure 27 Normalisation des données</p></figcaption>
 </figure>
 
@@ -1218,7 +1210,7 @@ Toutes les Service API d’un domaine doivent utiliser le modèle de données st
 Par conséquent, l’adaptateur avec l’interface normalisée est placé entre l’ancien système et ses consommateurs. L’adaptateur reçoit les appels émanant des applications client et se charge des transformations appropriées pour permettre l’utilisation de l’ancien système. L’accès aux systèmes existants est possible uniquement via des interfaces standardisées. La communication entre les services ne nécessite pas d’intégration point-to-point.
 
 <figure>
-<img src="./media/0122-fr-image27.png" style="width:6.69291in;height:2.97088in" />
+<img src="media/eCH-0122-20-fr-027.png" style="width:6.69291in;height:2.97088in" />
 <figcaption><p><span id="_Toc195274632" class="anchor"></span>Figure 28 Adaptateur</p></figcaption>
 </figure>
 
@@ -1235,7 +1227,7 @@ Cette forme d’accès externe aux services internes peut aussi être utilisée 
 NB: Les services de domaine n’accèdent pas à la passerelle API du même domaine. Autrement dit, les services de domaine n’accèdent pas aux services d’interaction de leur propre domaine.
 
 <figure>
-<img src="./media/0122-fr-image28.jpeg" style="width:5.13499in;height:3.15625in" alt="Ein Bild, das Text, Diagramm, Screenshot, Schrift enthält. KI-generierte Inhalte können fehlerhaft sein." />
+<img src="media/eCH-0122-20-fr-028.jpeg" style="width:5.13499in;height:3.15625in" alt="Ein Bild, das Text, Diagramm, Screenshot, Schrift enthält. KI-generierte Inhalte können fehlerhaft sein." />
 <figcaption><p><span id="_Toc195274633" class="anchor"></span>Figure 29 Point de terminaison numérique</p></figcaption>
 </figure>
 
@@ -1246,7 +1238,7 @@ Cela implique que les services d’interaction n’appellent aucun système exte
 Plusieurs processus et services peuvent réutiliser des fonctions communes. L’accès aux données personnelles des habitantes et habitants ou aux plans d’un bâtiment peut par exemple être utilisé dans le cadre de différents processus de l’administration fédérale ou cantonale.
 
 <figure>
-<img src="./media/0122-fr-image29.png" style="width:2.99213in;height:2.79994in" />
+<img src="media/eCH-0122-20-fr-029.png" style="width:2.99213in;height:2.79994in" />
 <figcaption><p><span id="_Toc195274634" class="anchor"></span>Figure 30 Services agnostiques</p></figcaption>
 </figure>
 
@@ -1258,9 +1250,7 @@ L’introduction de services agnostiques conduit à une stratification de l’ar
 
 1.  Les services agnostiques peuvent certes accéder à d’autres services agnostiques, mais pas de services spécifiques à un processus.
 
-<!-- -->
-
-25. Les services spécifiques au processus peuvent accéder à des services agnostiques et d’autres services spécifiques au processus.
+2.  Les services spécifiques au processus peuvent accéder à des services agnostiques et d’autres services spécifiques au processus.
 
 ### Stratification des services
 
@@ -1286,20 +1276,18 @@ Ces catégories de services constituent une forme de stratification:
 
 1.  Les services d’interaction peuvent être couplés à des services de n’importe quelle catégorie.
 
-<!-- -->
+2.  Les services de processus doivent tout au plus être couplés entre eux ou avec des services agnostiques (services fonctionnels, d’inventaire et utilitaires).
 
-26. Les services de processus doivent tout au plus être couplés entre eux ou avec des services agnostiques (services fonctionnels, d’inventaire et utilitaires).
+3.  Les services fonctionnels doivent tout au plus être couplés entre eux ou avec des services d’inventaire, de régulation et utilitaires.
 
-27. Les services fonctionnels doivent tout au plus être couplés entre eux ou avec des services d’inventaire, de régulation et utilitaires.
+4.  Les services d’inventaire doivent tout au plus être couplés entre eux ou avec des services de régulation et utilitaires.
 
-28. Les services d’inventaire doivent tout au plus être couplés entre eux ou avec des services de régulation et utilitaires.
-
-29. Les services utilitaires doivent tout au plus être couplés entre eux.
+5.  Les services utilitaires doivent tout au plus être couplés entre eux.
 
 En règle générale, les services numériques des couches supérieures peuvent avoir accès à des combinaisons de services de plusieurs couches en dessous, y compris les services de même couche.
 
 <figure>
-<img src="./media/0122-fr-image30.jpeg" style="width:6.69291in;height:4.62115in" alt="Ein Bild, das Text, Screenshot, Diagramm, Plan enthält. KI-generierte Inhalte können fehlerhaft sein." />
+<img src="media/eCH-0122-20-fr-030.jpeg" style="width:6.69291in;height:4.62115in" alt="Ein Bild, das Text, Screenshot, Diagramm, Plan enthält. KI-generierte Inhalte können fehlerhaft sein." />
 <figcaption><p><span id="_Toc195274635" class="anchor"></span>Figure 31 Stratification des services</p></figcaption>
 </figure>
 
@@ -1344,19 +1332,19 @@ Dans ce document, nous expliquons l’architecture One-Stop-Shop en nous appuyan
 Une organisation ayant son siège dans un pays et opérant dans ce même pays (en vendant un produit ou une prestation de service à sa clientèle locale par exemple) est tenue de s’inscrire au registre de ce pays, de s’acquitter de la TVA auprès des autorités des contributions de ce pays, etc. Si l’organisation opère sur des marchés étrangers, elle doit traditionnellement prendre contact avec les autorités de ces pays afin de s’y inscrire, de s’acquitter de la TVA, etc. Ce modèle classique est illustré par la [Figure 32](#_Ref171427095).
 
 <figure>
-<img src="./media/0122-fr-image31.png" style="width:3.50394in;height:3.39938in" />
+<img src="media/eCH-0122-20-fr-031.png" style="width:3.50394in;height:3.39938in" />
 <figcaption><p><span id="_Ref171427095" class="anchor"></span>Figure 32: Entreprises sur les marchés et autorités nationaux et étrangers (simplifié)</p></figcaption>
 </figure>
 
 Les autorités à l’étranger peuvent avoir recours à différentes interfaces d’affaires et différents objets d’affaires pour les informations à caractère personnel et transactionnel; une situation illustrée par la [Figure 33](#_Ref128668169). La charge administrative et financière supplémentaire imposée par les autorités étrangères risque de dissuader l’entreprise d’opérer sur ces marchés.
 
 <figure>
-<img src="./media/0122-fr-image32.png" style="width:3.93701in;height:3.89116in" />
+<img src="media/eCH-0122-20-fr-032.png" style="width:3.93701in;height:3.89116in" />
 <figcaption><p><span id="_Ref128668169" class="anchor"></span>Figure 33 Entreprises sur les marchés et autorités nationaux et étrangers (interfaces et objets d’affaires)</p></figcaption>
 </figure>
 
 <figure>
-<img src="./media/0122-fr-image33.png" style="width:3.46457in;height:3.44588in" />
+<img src="media/eCH-0122-20-fr-033.png" style="width:3.46457in;height:3.44588in" />
 <figcaption><p><span id="_Ref171427868" class="anchor"></span>Figure 34: One-Stop-Shop pour prestations de services d’entreprise</p></figcaption>
 </figure>
 
@@ -1369,17 +1357,17 @@ Dans nos diagrammes, l’entreprise en question propose des prestations numériq
 Il peut s’agir d’une entreprise du secteur public ou privé. Elle peut en outre proposer plusieurs services soumis à des réglementations différentes. Cela signifie que les réglementations qui s’appliquent au One-Stop-Shop peuvent ne pas s’appliquer à l’ensemble des prestations et des processus de l’entreprise. Afin de marquer visuellement ce cas d’application dans les diagrammes, l’entreprise n’est que partiellement couverte par le champ d’application des règles administratives pertinentes.
 
 <figure>
-<img src="./media/0122-fr-image34.png" style="width:3.54331in;height:3.39522in" />
+<img src="media/eCH-0122-20-fr-034.png" style="width:3.54331in;height:3.39522in" />
 <figcaption><p><span id="_Ref128668350" class="anchor"></span>Figure 35: Prestation numérique sur les marchés et les autorités nationaux et étrangers</p></figcaption>
 </figure>
 
 <figure>
-<img src="./media/0122-fr-image35.png" style="width:3.54331in;height:3.44988in" />
+<img src="media/eCH-0122-20-fr-035.png" style="width:3.54331in;height:3.44988in" />
 <figcaption><p><span id="_Ref128668344" class="anchor"></span>Figure 36 One-Stop-Shop pour prestations numériques</p></figcaption>
 </figure>
 
 <figure>
-<img src="./media/0122-fr-image36.png" style="width:3.54331in;height:3.45026in" />
+<img src="media/eCH-0122-20-fr-036.png" style="width:3.54331in;height:3.45026in" />
 <figcaption><p><span id="_Ref128668477" class="anchor"></span>Figure 37 Exigences et autorité de surveillance pour les prestations numériques concernant les marchés nationaux et étrangers</p></figcaption>
 </figure>
 
@@ -1396,7 +1384,7 @@ Les modèles relatifs au principe One-Stop-Shop font ressortir la dépendance vi
 L’approche One-Stop-Shop a pour but de permettre aux organisations et aux individus de gérer, depuis leur lieu de résidence, la protection des données franchissant les frontières. Elle exige en outre un traitement cohérent de tels enjeux dans les pays de l’UE et de l’AELE.
 
 <figure>
-<img src="./media/0122-fr-image37.png" style="width:3.54331in;height:3.49987in" />
+<img src="media/eCH-0122-20-fr-037.png" style="width:3.54331in;height:3.49987in" />
 <figcaption><p><span id="_Toc195274642" class="anchor"></span>Figure 38: One-Stop-Shop pour les exigences et l’autorité de surveillance pour les prestations numériques</p></figcaption>
 </figure>
 
@@ -1421,7 +1409,7 @@ Le catalogue de données doit être présenté comme un élément central d’un
 Sur la [Figure 39](#_Ref171428137), l’utilisateur d’une application a besoin d’accéder aux données B. L’application accède au catalogue de données afin de découvrir quelle prestation numérique met à disposition les données B. Les fournisseurs de données A et B ont déjà mis à disposition les métadonnées correspondantes dans le registre central des métadonnées. En cas de succès de la reconnaissance, l’application accède aux données du fournisseur de données B correspondant.
 
 <figure>
-<img src="./media/0122-fr-image38.png" style="width:5.47244in;height:3.5557in" />
+<img src="media/eCH-0122-20-fr-038.png" style="width:5.47244in;height:3.5557in" />
 <figcaption><p><span id="_Ref171428137" class="anchor"></span>Figure 39: Métadonnées centralisées</p></figcaption>
 </figure>
 
@@ -1868,7 +1856,7 @@ Plusieurs modèles technologiques habituellement utilisés en appui ou en combin
 # Annexe G – Capacités d’affaires pour le traitement des affaires
 
 <figure>
-<img src="./media/0122-fr-image39.png" style="width:6.69291in;height:3.03818in" />
+<img src="media/eCH-0122-20-fr-039.png" style="width:6.69291in;height:3.03818in" />
 <figcaption><p><span id="_Toc195274644" class="anchor"></span>Figure 40: Value Chain et capacités de traitement des affaires</p></figcaption>
 </figure>
 
@@ -1877,7 +1865,7 @@ Dans la quasi-totalité des domaines, les capacités de traitement des affaires 
 L’illustration suivante est une proposition de structuration en huit capacités d’affaires.
 
 <figure>
-<img src="./media/0122-fr-image40.png" style="width:6.69291in;height:1.67486in" />
+<img src="media/eCH-0122-20-fr-040.png" style="width:6.69291in;height:1.67486in" />
 <figcaption><p><span id="_Toc195274645" class="anchor"></span>Figure 41: Capacités d’affaires concernant le traitement des affaires (proposition d’utilisation)</p></figcaption>
 </figure>
 
